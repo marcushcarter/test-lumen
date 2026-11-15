@@ -1,0 +1,12 @@
+[asset]
+guid = '354dd61d25f7199a'
+type = 3
+version = 1
+
+[import]
+mode = 'mesh_only'
+source = 'D:/Dev/Assets/Playground/stairs-railings/source/STAIRS AND RAILINGS/STAIRS AND RAILINGS.obj'
+
+[model]
+materials = [ '', '', '', '', '', '' ]
+mesh = '6a7d4c29a7dbc099'

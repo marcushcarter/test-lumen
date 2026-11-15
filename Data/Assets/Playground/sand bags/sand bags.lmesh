@@ -1,0 +1,25 @@
+[asset]
+guid = '1d7dcd695c888137'
+type = 2
+version = 1
+
+[import]
+collision_error = 0.15000000596046448
+collision_exclude_masked = true
+collision_min_feature = 0.5
+collision_type = 'mesh'
+dag_level = 'clustered_dag'
+generate_collision = true
+group_size = 8
+load_skeleton = true
+max_levels = 10
+max_tris = 64
+max_verts = 64
+rotation = [ 0.0, 0.0, 0.0 ]
+scale = 1.0
+source = 'D:/Dev/Assets/Other/sand_bags/scene.gltf'
+translation = [ 0.0, 0.0, 0.0 ]
+
+[mesh]
+collision = true
+skinned = false

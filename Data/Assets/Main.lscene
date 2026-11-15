@@ -1,0 +1,299 @@
+[asset]
+guid = '99ded9b4ab970c0e'
+type = 9
+version = 1
+
+[world.environment]
+manual_ev100 = 15.0
+
+[[world.entities]]
+guid = 'ca6db72e29fb3e6c'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape0_half_extents = [ 0.5, 0.5, 0.5 ]
+    shape0_half_height = 0.5
+    shape0_position = [ 0.0, 0.0, 0.0 ]
+    shape0_radius = 0.5
+    shape0_rotation = [ 0.0, 0.0, 0.0 ]
+    shape0_type = 3
+    shape_count = 1
+    trigger = false
+
+    [world.entities.model]
+    model = '767257103b1e8dba'
+
+    [world.entities.name]
+    name = 'ground plane'
+
+    [world.entities.parent]
+    parent = 'b24ad056ba0d4e18'
+
+    [world.entities.transform]
+    position = [ 0.0, 0.0, 0.0 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 100.0, 1.0, 100.0 ]
+
+[[world.entities]]
+guid = 'e9bbc6f4b01b761c'
+tags = [ 'player' ]
+
+    [world.entities.locomotion]
+    crouch_height = 1.2000000476837158
+    height = 1.7999999523162842
+    locomotion = '2f5a1d9985970665'
+    max_step_height = 0.4000000059604645
+    model_yaw = 0.0
+    radius = 0.30000001192092896
+
+    [world.entities.model]
+    model = '052b903a1ce3399d'
+
+    [world.entities.name]
+    name = 'Player'
+
+    [world.entities.transform]
+    position = [ -0.29664182662963867, 0.0, 0.0 ]
+    rotation = [ 0.0, 0.7071068286895752, 0.0, -0.7071067094802856 ]
+    scale = [ 0.9999884366989136, 1.0, 0.9999884366989136 ]
+
+[[world.entities]]
+guid = '40122fbcef14b36a'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape0_half_extents = [ 0.5, 0.5, 0.5 ]
+    shape0_half_height = 0.5
+    shape0_position = [ 0.0, 0.0, 0.0 ]
+    shape0_radius = 0.5
+    shape0_rotation = [ 0.0, 0.0, 0.0 ]
+    shape0_type = 3
+    shape_count = 1
+    trigger = false
+
+    [world.entities.model]
+    model = 'ebfb6128125b8721'
+
+    [world.entities.name]
+    name = 'scafolding'
+
+    [world.entities.parent]
+    parent = 'b24ad056ba0d4e18'
+
+    [world.entities.transform]
+    position = [ 460.20001220703125, 0.0, -209.10000610351562 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.2999999523162842, 1.0, 1.2999999523162842 ]
+
+[[world.entities]]
+guid = '6ad9e2084879fdf7'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape0_half_extents = [ 0.5, 0.5, 0.5 ]
+    shape0_half_height = 0.5
+    shape0_position = [ 0.0, 0.0, 0.0 ]
+    shape0_radius = 0.5
+    shape0_rotation = [ 0.0, 0.0, 0.0 ]
+    shape0_type = 3
+    shape_count = 1
+    trigger = false
+
+    [world.entities.model]
+    model = 'b24f8c5635756786'
+
+    [world.entities.name]
+    name = 'ramp'
+
+    [world.entities.parent]
+    parent = 'b24ad056ba0d4e18'
+
+    [world.entities.transform]
+    position = [ 0.0, 0.0, 5.5 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 2.0, 2.0, 2.0 ]
+
+[[world.entities]]
+guid = 'b24ad056ba0d4e18'
+tags = [ 'expanded' ]
+
+    [world.entities.name]
+    name = 'Level'
+
+[[world.entities]]
+guid = 'd5537751a588da39'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape0_half_extents = [ 0.5, 0.5, 0.5 ]
+    shape0_half_height = 0.5
+    shape0_position = [ 0.0, 0.0, 0.0 ]
+    shape0_radius = 0.5
+    shape0_rotation = [ 0.0, 0.0, 0.0 ]
+    shape0_type = 3
+    shape_count = 1
+    trigger = false
+
+    [world.entities.model]
+    model = 'f91bd48808c09820'
+
+    [world.entities.name]
+    name = 'fences'
+
+    [world.entities.parent]
+    parent = 'b24ad056ba0d4e18'
+
+    [world.entities.transform]
+    position = [ -6.486832618713379, 0.0, -22.809402465820312 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '4803ccd229062378'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape0_half_extents = [ 0.5, 0.5, 0.5 ]
+    shape0_half_height = 0.3100000023841858
+    shape0_position = [ 0.0, 0.0, 0.0 ]
+    shape0_radius = 0.1599999964237213
+    shape0_rotation = [ 0.0, 0.0, 0.0 ]
+    shape0_type = 2
+    shape_count = 1
+    trigger = false
+
+    [world.entities.model]
+    model = '6e82084986b06384'
+
+    [world.entities.name]
+    name = 'BJ'
+
+    [world.entities.parent]
+    parent = '89583678776e617e'
+
+    [world.entities.transform]
+    position = [ -0.4862380027770996, 0.5, 0.001012563705444336 ]
+    rotation = [ 0.0, 0.866025447845459, 0.0, 0.4999999701976776 ]
+    scale = [ 1.0000064373016357, 1.0, 1.0000064373016357 ]
+
+[[world.entities]]
+guid = '89583678776e617e'
+tags = [ 'expanded' ]
+
+    [world.entities.name]
+    name = 'Props'
+
+[[world.entities]]
+guid = '233bf379dd40871f'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape0_half_extents = [ 0.5, 0.5, 0.5 ]
+    shape0_half_height = 0.5
+    shape0_position = [ 0.0, 0.0, 0.0 ]
+    shape0_radius = 0.5
+    shape0_rotation = [ 0.0, 0.0, 0.0 ]
+    shape0_type = 3
+    shape_count = 1
+    trigger = false
+
+    [world.entities.model]
+    model = 'd51e981f6b4220ec'
+
+    [world.entities.name]
+    name = 'car'
+
+    [world.entities.parent]
+    parent = '89583678776e617e'
+
+    [world.entities.transform]
+    position = [ 7.199999809265137, 0.0, -1.2000000476837158 ]
+    rotation = [ 0.0, 0.9222009778022766, 0.0, -0.3867109715938568 ]
+    scale = [ 0.9999999403953552, 1.0, 0.9999999403953552 ]
+
+[[world.entities]]
+guid = 'bf6bdaf5a6c12f16'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape0_half_extents = [ 0.5, 0.5, 0.5 ]
+    shape0_half_height = 0.5
+    shape0_position = [ 0.0, 0.0, 0.0 ]
+    shape0_radius = 0.5
+    shape0_rotation = [ 0.0, 0.0, 0.0 ]
+    shape0_type = 3
+    shape_count = 1
+    trigger = false
+
+    [world.entities.model]
+    model = 'bc19a0f3007646a0'
+
+    [world.entities.name]
+    name = 'sandbags'
+
+    [world.entities.parent]
+    parent = 'b24ad056ba0d4e18'
+
+    [world.entities.transform]
+    position = [ 7.5, 0.0, 6.0 ]
+    rotation = [ 0.0, 0.3461170494556427, 0.0, 0.9381913542747498 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '49010073c60a2986'
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 2.0
+    motion = 2
+    restitution = 0.0
+    shape0_half_extents = [ 0.14000000059604645, 0.5, 0.09000000357627869 ]
+    shape0_half_height = 0.5
+    shape0_position = [ 0.0, 0.49000000953674316, 0.019999999552965164 ]
+    shape0_radius = 0.5
+    shape0_rotation = [ 0.0, 0.0, 0.0 ]
+    shape0_type = 0
+    shape_count = 1
+    trigger = false
+
+    [world.entities.model]
+    model = 'f8ce97d2c3e8d950'
+
+    [world.entities.name]
+    name = 'gas tank'
+
+    [world.entities.parent]
+    parent = '89583678776e617e'
+
+    [world.entities.transform]
+    position = [ 4.590975761413574, 0.8189175724983215, -4.501823425292969 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]

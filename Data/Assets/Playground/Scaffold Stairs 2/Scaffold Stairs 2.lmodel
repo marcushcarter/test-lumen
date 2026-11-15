@@ -1,0 +1,12 @@
+[asset]
+guid = 'ebfb6128125b8721'
+type = 3
+version = 1
+
+[import]
+mode = 'mesh_only'
+source = 'D:/Dev/Assets/Playground/scaffold-stairs-steel-construction/source/scaffold stairs.fbx'
+
+[model]
+materials = [ '' ]
+mesh = '7c30bce6dfc31a0f'

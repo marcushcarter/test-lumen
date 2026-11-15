@@ -1,0 +1,18 @@
+[animation]
+duration = 1.5
+frames = 46
+loop = true
+skeleton = '0d1bbf1c2f322e9d'
+tracks = 68
+
+[asset]
+guid = '5dd18df4dcf758f7'
+type = 6
+version = 1
+
+[import]
+clip = 'Unreal Take'
+rotation = [ -90.0, 0.0, 0.0 ]
+scale = 1.0
+source = 'D:/Dev/Assets/UE5 ALS Project/Animation Examples/Actions/ALS_N_LandRoll_F.FBX'
+translation = [ 0.0, 0.0, 0.0 ]

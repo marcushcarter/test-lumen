@@ -1,0 +1,12 @@
+[asset]
+guid = 'bc19a0f3007646a0'
+type = 3
+version = 1
+
+[import]
+mode = 'mesh_only'
+source = 'D:/Dev/Assets/Other/sand_bags/scene.gltf'
+
+[model]
+materials = [ '', '' ]
+mesh = '1d7dcd695c888137'

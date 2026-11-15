@@ -1,0 +1,12 @@
+[asset]
+guid = '6e82084986b06384'
+type = 3
+version = 1
+
+[import]
+mode = 'mesh_only'
+source = 'D:/Dev/Assets/Other/woman_seated_v16/scene.gltf'
+
+[model]
+materials = [ '' ]
+mesh = 'ebf51a4b481f804a'

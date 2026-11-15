@@ -1,0 +1,12 @@
+[asset]
+guid = '7480ef4a2b508089'
+type = 3
+version = 1
+
+[import]
+mode = 'mesh_only'
+source = 'D:/Dev/Assets/UE5 ALS Project/Meshes/SKM_UE4_Mannequin.FBX'
+
+[model]
+materials = [ '', '' ]
+mesh = 'a0d74a5c73874051'
