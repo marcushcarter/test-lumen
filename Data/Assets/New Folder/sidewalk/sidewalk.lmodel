@@ -1,0 +1,12 @@
+[asset]
+guid = 'd69bb579586296a1'
+type = 3
+version = 1
+
+[import]
+mode = 'mesh_only'
+source = 'D:/Dev/Assets/Other 2/sidewalk/scene.gltf'
+
+[model]
+materials = [ '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '' ]
+mesh = '3a343f7aa12d27f9'

@@ -1,0 +1,54 @@
+[asset]
+guid = '0ac5917fab191fd3'
+type = 3
+version = 1
+
+[import]
+mode = 'mesh_only'
+source = 'D:/Dev/Assets/Other 2/the-girl-in-the-shirt/source/Girl_Shirts/Girl_Shirts.obj'
+
+[model]
+materials = [
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    '',
+    ''
+]
+mesh = 'ddc6ce788622f320'

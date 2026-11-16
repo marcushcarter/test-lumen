@@ -5,9 +5,9 @@ version = 1
 
 [import]
 collision_error = 0.05000000074505806
-collision_exclude_masked = true
-collision_min_feature = 0.44999998807907104
-collision_type = 'mesh'
+collision_exclude_masked = false
+collision_min_feature = 0.15000000596046448
+collision_type = 'shapes'
 dag_level = 'clustered_dag'
 generate_collision = true
 group_size = 8
@@ -19,6 +19,16 @@ rotation = [ 0.0, 0.0, 0.0 ]
 scale = 1.0
 source = 'D:/Dev/Assets/Props/propane_gas_cylinder_50l/scene.gltf'
 translation = [ 0.0, 0.0, 0.0 ]
+
+    [[import.collision_shapes]]
+    half_extents = [ 0.15344184637069702, 0.5446817874908447, 0.15344184637069702 ]
+    half_height = 0.5446817874908447
+    name = 'Cylinder'
+    position = [ 1.6391277313232422e-07, 0.538790225982666, 5.960464477539062e-07 ]
+    radius = 0.15344184637069702
+    rotation = [ 0.0, 0.0, 0.0 ]
+    top_radius = 0.15344184637069702
+    type = 'cylinder'
 
 [mesh]
 collision = true

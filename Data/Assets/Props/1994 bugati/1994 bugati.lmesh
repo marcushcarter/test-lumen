@@ -4,10 +4,10 @@ type = 2
 version = 1
 
 [import]
-collision_error = 0.15000000596046448
+collision_error = 0.10000000149011612
 collision_exclude_masked = false
 collision_min_feature = 0.5
-collision_type = 'mesh'
+collision_type = 'hull'
 dag_level = 'clustered_dag'
 generate_collision = true
 group_size = 8

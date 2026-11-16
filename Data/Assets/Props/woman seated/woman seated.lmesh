@@ -9,7 +9,7 @@ collision_exclude_masked = true
 collision_min_feature = 0.15000000596046448
 collision_type = 'mesh'
 dag_level = 'clustered_dag'
-generate_collision = true
+generate_collision = false
 group_size = 8
 load_skeleton = true
 max_levels = 10
@@ -21,5 +21,4 @@ source = 'D:/Dev/Assets/Other/woman_seated_v16/scene.gltf'
 translation = [ 0.0, 0.0, 0.0 ]
 
 [mesh]
-collision = true
 skinned = false

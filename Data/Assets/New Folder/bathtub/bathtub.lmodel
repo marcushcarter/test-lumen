@@ -1,0 +1,12 @@
+[asset]
+guid = '47ee40070cdf7f0d'
+type = 3
+version = 1
+
+[import]
+mode = 'mesh_only'
+source = 'D:/Dev/Assets/Other 2/bathtub_with_shower/scene.gltf'
+
+[model]
+materials = [ '', '', '' ]
+mesh = '06015416d9eab91d'

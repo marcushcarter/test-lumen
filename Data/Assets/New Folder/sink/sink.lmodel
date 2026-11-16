@@ -1,0 +1,12 @@
+[asset]
+guid = '27d8aabe0806e9a2'
+type = 3
+version = 1
+
+[import]
+mode = 'mesh_only'
+source = 'D:/Dev/Assets/Other 2/sink/scene.gltf'
+
+[model]
+materials = [ '' ]
+mesh = '6fb29a708e9506ad'

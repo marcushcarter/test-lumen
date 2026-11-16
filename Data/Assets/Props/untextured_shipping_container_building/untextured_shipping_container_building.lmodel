@@ -1,0 +1,12 @@
+[asset]
+guid = 'ac7e3bf84afa57fc'
+type = 3
+version = 1
+
+[import]
+mode = 'mesh_only'
+source = 'D:/Dev/Assets/Props/untextured_shipping_container_building/scene.gltf'
+
+[model]
+materials = [ '' ]
+mesh = '314a444d6054217c'

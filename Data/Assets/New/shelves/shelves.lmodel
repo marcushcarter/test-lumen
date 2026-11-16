@@ -1,0 +1,12 @@
+[asset]
+guid = '1aa56328fea5eca7'
+type = 3
+version = 1
+
+[import]
+mode = 'mesh_only'
+source = 'D:/Dev/Assets/Props/old_shelves_tv_stand_and_closets/scene.gltf'
+
+[model]
+materials = [ '' ]
+mesh = 'cf4321fc40126ce8'

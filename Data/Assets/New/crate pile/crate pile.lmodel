@@ -1,0 +1,12 @@
+[asset]
+guid = '9d053d7bb83bebb7'
+type = 3
+version = 1
+
+[import]
+mode = 'mesh_only'
+source = 'D:/Dev/Assets/Props/crate_pile/scene.gltf'
+
+[model]
+materials = [ '' ]
+mesh = '51a13ef83cd66243'

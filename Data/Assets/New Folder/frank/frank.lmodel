@@ -1,0 +1,12 @@
+[asset]
+guid = '13673b696035d2f5'
+type = 3
+version = 1
+
+[import]
+mode = 'mesh_only'
+source = 'D:/Dev/Assets/Other 2/frank/scene.gltf'
+
+[model]
+materials = [ '' ]
+mesh = '993dcfbe9a34907d'

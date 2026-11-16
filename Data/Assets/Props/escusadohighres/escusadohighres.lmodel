@@ -1,0 +1,12 @@
+[asset]
+guid = '38f4b9962be2a559'
+type = 3
+version = 1
+
+[import]
+mode = 'mesh_only'
+source = 'D:/Dev/Assets/Props/toilet/source/escusadohighres/escusadohighres.obj'
+
+[model]
+materials = [ '', '', '' ]
+mesh = 'f83f74dfa3135903'
