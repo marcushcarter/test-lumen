@@ -1,0 +1,48 @@
+[asset]
+guid = '902461e68c70b3b0'
+type = 9
+version = 1
+
+[world.environment]
+manual_ev100 = 15.0
+
+[world.terrain]
+terrain = '4e46e98e664df274'
+
+[[world.entities]]
+guid = '1020159a7bf5ad8b'
+
+    [world.entities.name]
+    name = 'Player'
+
+    [world.entities.template]
+    template = 'a0149777db405f18'
+
+    [world.entities.transform]
+    position = [ -0.007780790328979492, 201.7305908203125, 0.006333149969577789 ]
+    rotation = [ 0.0, 0.7071068286895752, 0.0, -0.7071067094802856 ]
+    scale = [ 0.999940037727356, 1.0, 0.999940037727356 ]
+
+[[world.entities]]
+guid = '0d4b6028148e1701'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = '9d9b1c357f189135'
+
+    [world.entities.name]
+    name = 'bathtub'
+
+    [world.entities.transform]
+    position = [ -4.337713241577148, 202.04896545410156, 2.2028911113739014 ]
+    rotation = [ 0.0, -0.0621369443833828, 0.0, 0.9980676174163818 ]
+    scale = [ 1.0000007152557373, 1.0, 1.0000007152557373 ]

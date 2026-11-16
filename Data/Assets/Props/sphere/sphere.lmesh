@@ -1,13 +1,13 @@
 [asset]
-guid = '3a343f7aa12d27f9'
+guid = 'e307460d76d72314'
 type = 2
 version = 1
 
 [import]
 collision_error = 0.019999999552965164
 collision_exclude_masked = true
-collision_min_feature = 0.15000000596046448
-collision_type = 'mesh'
+collision_min_feature = 0.0
+collision_type = 'sphere'
 dag_level = 'clustered_dag'
 generate_collision = true
 group_size = 8
@@ -17,7 +17,7 @@ max_tris = 64
 max_verts = 64
 rotation = [ 0.0, 0.0, 0.0 ]
 scale = 1.0
-source = 'D:/Dev/Assets/Other 2/sidewalk/scene.gltf'
+source = 'D:/Dev/Assets/Meshes/Primitives/spherefbx/source/sphere.fbx'
 translation = [ 0.0, 0.0, 0.0 ]
 
 [mesh]

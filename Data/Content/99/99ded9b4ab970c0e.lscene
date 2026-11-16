@@ -6,6 +6,12 @@ version = 1
 [world.environment]
 manual_ev100 = 15.0
 
+[world.shadows]
+player_shadow = true
+
+[world.terrain]
+terrain = 'ef705e6af06147b8'
+
 [[world.entities]]
 guid = 'ca6db72e29fb3e6c'
 tags = [ 'static' ]
@@ -35,22 +41,12 @@ tags = [ 'static' ]
 
 [[world.entities]]
 guid = 'e9bbc6f4b01b761c'
-tags = [ 'player' ]
-
-    [world.entities.locomotion]
-    crouch_height = 1.2000000476837158
-    height = 1.7999999523162842
-    locomotion = '2f5a1d9985970665'
-    max_slope = 45.0
-    max_step_height = 0.20000000298023224
-    model_yaw = 0.0
-    radius = 0.30000001192092896
-
-    [world.entities.model]
-    model = '052b903a1ce3399d'
 
     [world.entities.name]
     name = 'Player'
+
+    [world.entities.template]
+    template = 'a0149777db405f18'
 
     [world.entities.transform]
     position = [ 0.28950822353363037, 0.0, -1.855780839920044 ]
@@ -113,7 +109,6 @@ tags = [ 'static' ]
 
 [[world.entities]]
 guid = 'b24ad056ba0d4e18'
-tags = [ 'expanded' ]
 
     [world.entities.name]
     name = 'Level'
@@ -181,7 +176,6 @@ tags = [ 'static' ]
 
 [[world.entities]]
 guid = '89583678776e617e'
-tags = [ 'expanded' ]
 
     [world.entities.name]
     name = 'Props'
@@ -841,7 +835,6 @@ tags = [ 'static' ]
 
 [[world.entities]]
 guid = '25b891fb93c7bd35'
-tags = [ 'expanded' ]
 
     [world.entities.name]
     name = 'Angels'
@@ -896,9 +889,9 @@ tags = [ 'static' ]
     parent = 'c467d6571754d749'
 
     [world.entities.transform]
-    position = [ 3.978386878967285, 0.024202346801757812, 9.330163955688477 ]
-    rotation = [ 0.0, 0.946915328502655, 0.0, -0.3214830458164215 ]
-    scale = [ 1.0000193119049072, 1.0, 1.0000193119049072 ]
+    position = [ 13.252204895019531, 0.14585542678833008, 12.027290344238281 ]
+    rotation = [ 0.0, 0.9999693632125854, 0.0, 0.007838577963411808 ]
+    scale = [ 1.0002177953720093, 1.0, 1.0002177953720093 ]
 
 [[world.entities]]
 guid = '6738e873ed50e7c7'
@@ -950,9 +943,9 @@ tags = [ 'static' ]
     parent = 'c467d6571754d749'
 
     [world.entities.transform]
-    position = [ 13.588410377502441, -0.0077495574951171875, -10.804950714111328 ]
-    rotation = [ 0.0, 1.0, 0.0, 1.4901161193847656e-08 ]
-    scale = [ 1.0000044107437134, 1.0, 1.0000044107437134 ]
+    position = [ 12.652131080627441, -0.0077495574951171875, 11.952408790588379 ]
+    rotation = [ 0.0, 0.7071068286895752, 0.0, 0.7071067094802856 ]
+    scale = [ 1.5062626600265503, 1.506293535232544, 1.5062626600265503 ]
 
 [[world.entities]]
 guid = '936d4aaa691c399b'
@@ -977,9 +970,9 @@ tags = [ 'static' ]
     parent = 'c467d6571754d749'
 
     [world.entities.transform]
-    position = [ 13.916050910949707, -0.008327960968017578, -12.203058242797852 ]
-    rotation = [ 0.0, 0.7071068286895752, 0.0, 0.7071067094802856 ]
-    scale = [ 0.2999981641769409, 0.30000001192092896, 0.2999981641769409 ]
+    position = [ 10.866745948791504, -0.008327960968017578, 10.571617126464844 ]
+    rotation = [ 0.0, 0.7071068286895752, 0.0, -0.7071067094802856 ]
+    scale = [ 0.2999768555164337, 0.30000001192092896, 0.2999768555164337 ]
 
 [[world.entities]]
 guid = '65fa99f042cabb1e'
@@ -1004,9 +997,9 @@ tags = [ 'static' ]
     parent = 'c467d6571754d749'
 
     [world.entities.transform]
-    position = [ 12.162286758422852, -0.006577014923095703, -16.009950637817383 ]
+    position = [ 12.162286758422852, 0.5996901988983154, -16.009950637817383 ]
     rotation = [ 0.0, -0.2588191330432892, 0.0, 0.9659258127212524 ]
-    scale = [ 0.9999988675117493, 1.0, 0.9999988675117493 ]
+    scale = [ 0.999998927116394, 1.0, 0.999998927116394 ]
 
 [[world.entities]]
 guid = '28345318306808c7'
@@ -1031,9 +1024,9 @@ tags = [ 'static' ]
     parent = 'c467d6571754d749'
 
     [world.entities.transform]
-    position = [ 13.915815353393555, -0.008031368255615234, -13.824335098266602 ]
-    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
-    scale = [ 1.0, 1.0, 1.0 ]
+    position = [ 14.229239463806152, -0.008031368255615234, 12.021868705749512 ]
+    rotation = [ 0.0, 0.7071068286895752, 0.0, 0.7071067094802856 ]
+    scale = [ 0.9999884366989136, 1.0, 0.9999884366989136 ]
 
 [[world.entities]]
 guid = '9dc7e42e85e3c838'
@@ -1058,7 +1051,7 @@ tags = [ 'static' ]
     parent = 'c467d6571754d749'
 
     [world.entities.transform]
-    position = [ 14.175999641418457, 0.005916118621826172, -15.268670082092285 ]
+    position = [ 14.175999641418457, 0.005916118621826172, 6.483176231384277 ]
     rotation = [ 0.0, 0.0, 0.0, 1.0 ]
     scale = [ 1.0, 1.0, 1.0 ]
 
@@ -1112,9 +1105,45 @@ tags = [ 'static' ]
     model = '0ac5917fab191fd3'
 
     [world.entities.name]
-    name = 'Model'
+    name = 'BJ2'
+
+    [world.entities.parent]
+    parent = '89583678776e617e'
 
     [world.entities.transform]
     position = [ -0.988640546798706, 0.010018348693847656, -1.6865218877792358 ]
     rotation = [ 0.0, 0.3623553514480591, 0.0, 0.9320400357246399 ]
     scale = [ 2.630544424057007, 2.630492925643921, 2.630544424057007 ]
+
+[[world.entities]]
+guid = 'c374fdbcdd2b1df6'
+tags = [ 'static' ]
+
+    [world.entities.locomotion]
+    crouch_height = 1.2000000476837158
+    height = 1.7999999523162842
+    locomotion = '2f5a1d9985970665'
+    max_slope = 45.0
+    max_step_height = 0.44999998807907104
+    model_yaw = 0.0
+    radius = 0.30000001192092896
+
+    [world.entities.model]
+    model = '7480ef4a2b508089'
+
+    [world.entities.name]
+    name = 'Robot'
+
+    [world.entities.parent]
+    parent = 'c3c17f91fda34116'
+
+    [world.entities.transform]
+    position = [ -5.029003143310547, 7.6151628494262695, -0.5088111758232117 ]
+    rotation = [ 0.0, 0.7071068286895752, 0.0, 0.7071067094802856 ]
+    scale = [ 0.9999999403953552, 1.0, 0.9999999403953552 ]
+
+[[world.entities]]
+guid = 'c3c17f91fda34116'
+
+    [world.entities.name]
+    name = 'NPCs'
