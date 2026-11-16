@@ -1,0 +1,19 @@
+[asset]
+guid = '38418f8104a0f5d8'
+type = 10
+version = 1
+
+[import]
+source = 'D:/Dev/Assets/Textures/Height Maps/Mountain Range 8k Height Map/Mountain Range 8k Height Map/Mountain Range Height Map PNG.png'
+source_bits = 16
+source_height = 8192
+source_width = 8192
+
+[terrain]
+height_max = 512.0
+height_min = 0.0
+samples_x = 8192
+samples_y = 8192
+spacing = 1.0
+tiles_x = 32
+tiles_y = 32

@@ -1,0 +1,12 @@
+[asset]
+guid = '9fc330f2321dd3b0'
+type = 7
+version = 1
+
+[blend_space]
+preview_mesh = ''
+
+    [[blend_space.samples]]
+    clip = '0c400f0e8a2269b3'
+    position = 1.0
+    speed = 1.5

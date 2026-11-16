@@ -1,5 +1,5 @@
 [asset]
-guid = '4a0d2e7c44867df7'
+guid = 'cdde2369da2006ac'
 type = 7
 version = 1
 
@@ -7,11 +7,11 @@ version = 1
 preview_mesh = ''
 
     [[blend_space.samples]]
-    clip = '1f3337e2a7cdc070'
+    clip = '146e012c2e1407e7'
     position = 1.0
     speed = 1.5
 
     [[blend_space.samples]]
-    clip = '4180a65ebaf146ec'
+    clip = 'afcd5d6f14b46afa'
     position = 2.0
     speed = 3.5

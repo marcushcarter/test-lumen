@@ -1,0 +1,12 @@
+[asset]
+guid = 'a5f5ee3142f87e21'
+type = 3
+version = 1
+
+[import]
+mode = 'mesh_only'
+source = 'D:/Dev/Assets/Meshes/Props/photorealistic_bathtub/scene.gltf'
+
+[model]
+materials = [ '' ]
+mesh = 'd0292a8e0b347751'

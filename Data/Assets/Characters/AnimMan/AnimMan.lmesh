@@ -1,5 +1,5 @@
 [asset]
-guid = '3b8631435d1ab107'
+guid = 'a5162c8cd6a599a3'
 type = 2
 version = 1
 
@@ -21,5 +21,5 @@ source = 'D:/Dev/Assets/UE5 ALS Project/Meshes/AnimMan.FBX'
 translation = [ 0.0, 0.0, 0.0 ]
 
 [mesh]
-skeleton = '0d1bbf1c2f322e9d'
+skeleton = '2e968be290fb8732'
 skinned = true

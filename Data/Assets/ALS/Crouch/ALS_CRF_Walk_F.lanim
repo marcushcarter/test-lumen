@@ -2,11 +2,11 @@
 duration = 1.1333333253860474
 frames = 35
 loop = true
-skeleton = '0d1bbf1c2f322e9d'
+skeleton = '2e968be290fb8732'
 tracks = 68
 
 [asset]
-guid = '6dd9065f14872b76'
+guid = '960a2c058b7d340c'
 type = 6
 version = 1
 

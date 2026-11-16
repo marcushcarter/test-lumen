@@ -1,0 +1,17 @@
+[asset]
+guid = 'cdde2369da2006ac'
+type = 7
+version = 1
+
+[blend_space]
+preview_mesh = ''
+
+    [[blend_space.samples]]
+    clip = '146e012c2e1407e7'
+    position = 1.0
+    speed = 1.5
+
+    [[blend_space.samples]]
+    clip = 'afcd5d6f14b46afa'
+    position = 2.0
+    speed = 3.5
