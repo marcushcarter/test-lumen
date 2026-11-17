@@ -3,13 +3,30 @@ guid = '8c72ffced3cb6aa1'
 type = 2
 version = 1
 
+[[dynamics.chains]]
+angle_limit = 60.0
+damping = 0.1420000046491623
+inertia = 0.5
+radius = 0.03500000014901161
+root = 'C_Ponytail_B_Root_Jnt'
+stiffness = 0.05000000074505806
+
+[[dynamics.cloths]]
+bend = 0.30000001192092896
+damping = 0.05000000074505806
+inertia = 0.6700000166893005
+max_distance = 0.3499999940395355
+resolution = 24
+root = 'C_Scarf_A_Joint2_Jnt'
+stretch = 1.0
+thickness = 0.019999999552965164
+
 [import]
 collision_error = 0.019999999552965164
 collision_exclude_masked = true
 collision_min_feature = 0.15000000596046448
 collision_type = 'mesh'
 dag_level = 'clustered_dag'
-generate_collision = false
 group_size = 8
 load_skeleton = true
 max_levels = 10
@@ -21,5 +38,4 @@ source = 'D:/Dev/Assets/UE5 ALS Project/Meshes/Echo.FBX'
 translation = [ 0.0, 0.0, 0.0 ]
 
 [mesh]
-skeleton = 'f7fb7bf2c6059013'
 skinned = true

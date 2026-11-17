@@ -1,5 +1,5 @@
 [asset]
-guid = 'd12284625fafd524'
+guid = 'bbfdee2f0e91e8a5'
 type = 2
 version = 1
 
@@ -9,7 +9,6 @@ collision_exclude_masked = true
 collision_min_feature = 0.15000000596046448
 collision_type = 'mesh'
 dag_level = 'clustered_dag'
-generate_collision = false
 group_size = 8
 load_skeleton = true
 max_levels = 10
@@ -17,9 +16,9 @@ max_tris = 64
 max_verts = 64
 rotation = [ 0.0, 0.0, 0.0 ]
 scale = 1.0
-source = 'D:/Dev/Assets/UE5 ALS Project/Meshes/SKM_Echo_Lumen.FBX'
+source = 'D:/Dev/Assets/Meshes/Primitives/plane.obj'
 translation = [ 0.0, 0.0, 0.0 ]
 
 [mesh]
-skeleton = 'c358ec7603f39bb0'
-skinned = true
+collision = true
+skinned = false

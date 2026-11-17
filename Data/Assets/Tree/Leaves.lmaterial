@@ -1,0 +1,14 @@
+[asset]
+guid = '2205a265a2861f04'
+type = 4
+version = 1
+
+[import]
+name = 'Leaves'
+source = 'D:/Dev/Assets/Meshes/Environment/realistic_high_poly_tree/scene.gltf'
+
+[material]
+alpha_cutoff = 0.31542953848838806
+alpha_mode = 'Masked'
+mask_texture = 'b105f17fe9357632'
+two_sided = true

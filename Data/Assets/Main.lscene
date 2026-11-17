@@ -6,15 +6,23 @@ version = 1
 [world.environment]
 manual_ev100 = 15.0
 
+[world.physics]
+chains = true
+cloth = true
+gravity = 9.8100004196167
+
 [world.shadows]
-player_shadow = false
+cascade0_shadow = true
+cascade1_shadow = true
+heightfield_shadow = true
+player_shadow = true
 
 [world.terrain]
 terrain = '38418f8104a0f5d8'
 
 [[world.entities]]
 guid = '1ea4d5e747eaa7db'
-tags = [ 'player' ]
+tags = [ 'player', 'disabled' ]
 
     [world.entities.locomotion]
     crouch_height = 1.1200000047683716
@@ -58,6 +66,9 @@ tags = [ 'static' ]
     [world.entities.name]
     name = 'Bathtub'
 
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
     [world.entities.transform]
     position = [ 1.971667766571045, 201.97091674804688, 3.847172260284424 ]
     rotation = [ 0.0, 0.6087614297866821, 0.0, 0.7933533787727356 ]
@@ -65,7 +76,7 @@ tags = [ 'static' ]
 
 [[world.entities]]
 guid = 'dd30f003d2e93086'
-tags = [ 'player', 'disabled' ]
+tags = [ 'player' ]
 
     [world.entities.locomotion]
     crouch_height = 1.2000000476837158
@@ -91,34 +102,901 @@ tags = [ 'player', 'disabled' ]
     scale = [ 1.0, 1.0, 1.0 ]
 
 [[world.entities]]
-guid = '09dcd823dcf89375'
-tags = [ 'player', 'disabled' ]
-
-    [world.entities.locomotion]
-    crouch_height = 1.2000000476837158
-    height = 1.7999999523162842
-    locomotion = '6f601d474b61a23c'
-    max_slope = 45.0
-    max_step_height = 0.44999998807907104
-    model_yaw = 0.0
-    radius = 0.30000001192092896
-
-    [world.entities.model]
-    model = 'f6443a8370cc1a21'
-
-    [world.entities.name]
-    name = 'Echo (no hair)'
-
-    [world.entities.parent]
-    parent = 'c79b5e65a33dd0f2'
-
-    [world.entities.transform]
-    position = [ 0.0, 201.8000030517578, 0.0 ]
-    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
-    scale = [ 1.0, 1.0, 1.0 ]
-
-[[world.entities]]
 guid = 'c79b5e65a33dd0f2'
 
     [world.entities.name]
     name = 'Characters'
+
+[[world.entities]]
+guid = '18ccb3eaf2c1970a'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ -34.33045196533203, 200.70384216308594, -38.96953582763672 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '9fd5ee5336989b4c'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ -14.515670776367188, 201.71051025390625, -4.925821304321289 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '318535d227a8095c'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ -18.083532333374023, 201.09136962890625, -16.97296142578125 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '09c6b4b388ddd2b8'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ -5.907279968261719, 200.30970764160156, -33.661861419677734 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '90338272595ba430'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ 9.784244537353516, 201.03627014160156, -8.669563293457031 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = 'ba250b5eece76c0b'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ 7.746771812438965, 201.67672729492188, 1.6369638442993164 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '8dd6be97f47e2f1b'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ 0.376434326171875, 201.5328369140625, -3.690349578857422 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '2b4de78e82231d14'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ 2.689499855041504, 201.20123291015625, -8.100275039672852 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '7e93ce22ff9e87d1'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ 6.201022148132324, 201.20191955566406, -6.8212890625 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = 'eaae5ce16feaddff'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ 4.145137786865234, 201.59564208984375, -1.3638010025024414 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '570e66d9712c34e1'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ 2.66763973236084, 201.7744598388672, 1.0263252258300781 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '7da655f208c0ebf2'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ 5.6050591468811035, 201.90313720703125, 4.329270362854004 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = 'f8ef4c34ea2e5dd3'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ 10.511784553527832, 201.32374572753906, -2.6239004135131836 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '2be4f847be468da9'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ 6.72763204574585, 200.66537475585938, -18.610013961791992 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '213ff905bb2ba2eb'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ -2.057605743408203, 201.02764892578125, -13.02385139465332 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = 'ac90b7905d587616'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ -8.892040252685547, 201.22048950195312, -11.194978713989258 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = 'f287d3c321ec023c'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ -10.055501937866211, 200.84254455566406, -20.741455078125 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '50ed3b516c84d6e7'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ -7.4653167724609375, 201.47982788085938, -5.893146514892578 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '75f5fdcf8e8dc4c1'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ 14.15189266204834, 200.6609344482422, -15.917478561401367 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '3edcd3fe69249090'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ 12.406726837158203, 201.44210815429688, 1.2571945190429688 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = 'ae91d7e800adae23'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ 5.702695846557617, 202.1282501220703, 8.652482986450195 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '10361f5ffffc0730'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ 11.459304809570312, 201.8321990966797, 6.686423301696777 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '46f9816dac653380'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ -0.04375743865966797, 202.1193389892578, 5.280144691467285 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = 'd90a1375dfd1c1b3'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ 22.15076446533203, 200.9716033935547, -6.0848541259765625 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '55a2515920f2ef57'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ 22.197690963745117, 200.56375122070312, -15.408605575561523 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '3d388b22de7134ab'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ 15.897321701049805, 201.55979919433594, 3.4478940963745117 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '1df04e6e55a75ec8'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ 8.914121627807617, 201.775634765625, 4.0576372146606445 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '5c650a1df1ed41f2'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ -8.315673828125, 201.7811279296875, -1.8877887725830078 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '8601cd3baf78ea3b'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ 15.609285354614258, 200.87721252441406, -10.029668807983398 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = 'dbc08a03faf97b1c'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ 9.199843406677246, 199.9081268310547, -38.36823654174805 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '69eab106e5116cfb'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ 10.433382987976074, 202.0604248046875, 8.779509544372559 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '2082360c66ebcba5'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'a5f5ee3142f87e21'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = 'c193b4ba6c05df8e'
+
+    [world.entities.transform]
+    position = [ 4.1076860427856445, 202.03761291503906, 5.689326286315918 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = 'c193b4ba6c05df8e'
+
+    [world.entities.name]
+    name = 'tubs'
+
+[[world.entities]]
+guid = '4cd7acbe6a57bb13'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = 'f4796a845023a102'
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.transform]
+    position = [ 4.478179454803467, 200.96969604492188, -12.55853271484375 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]

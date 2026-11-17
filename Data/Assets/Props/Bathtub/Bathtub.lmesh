@@ -9,7 +9,6 @@ collision_exclude_masked = true
 collision_min_feature = 0.15000000596046448
 collision_type = 'mesh'
 dag_level = 'clustered_dag'
-generate_collision = true
 group_size = 8
 load_skeleton = true
 max_levels = 10

@@ -1,0 +1,12 @@
+[asset]
+guid = 'f4796a845023a102'
+type = 3
+version = 1
+
+[import]
+mode = 'full'
+source = 'D:/Dev/Assets/Meshes/Environment/realistic_high_poly_tree/scene.gltf'
+
+[model]
+materials = [ '14c5431881d64629', '2205a265a2861f04' ]
+mesh = 'f721e7d0b6de7cd3'

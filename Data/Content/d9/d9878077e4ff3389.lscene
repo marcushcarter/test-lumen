@@ -6,6 +6,11 @@ version = 1
 [world.environment]
 manual_ev100 = 15.0
 
+[world.physics]
+chains = true
+cloth = true
+gravity = 9.8100004196167
+
 [world.shadows]
 player_shadow = true
 
@@ -14,7 +19,7 @@ terrain = '38418f8104a0f5d8'
 
 [[world.entities]]
 guid = '1ea4d5e747eaa7db'
-tags = [ 'player', 'disabled' ]
+tags = [ 'player' ]
 
     [world.entities.locomotion]
     crouch_height = 1.1200000047683716
@@ -65,7 +70,7 @@ tags = [ 'static' ]
 
 [[world.entities]]
 guid = 'dd30f003d2e93086'
-tags = [ 'player' ]
+tags = [ 'player', 'disabled' ]
 
     [world.entities.locomotion]
     crouch_height = 1.2000000476837158
@@ -91,251 +96,7 @@ tags = [ 'player' ]
     scale = [ 1.0, 1.0, 1.0 ]
 
 [[world.entities]]
-guid = '09dcd823dcf89375'
-tags = [ 'player', 'disabled' ]
-
-    [world.entities.locomotion]
-    crouch_height = 1.2000000476837158
-    height = 1.7999999523162842
-    locomotion = '6f601d474b61a23c'
-    max_slope = 45.0
-    max_step_height = 0.44999998807907104
-    model_yaw = 0.0
-    radius = 0.30000001192092896
-
-    [world.entities.model]
-    model = 'f6443a8370cc1a21'
-
-    [world.entities.name]
-    name = 'Echo (no hair)'
-
-    [world.entities.parent]
-    parent = 'c79b5e65a33dd0f2'
-
-    [world.entities.transform]
-    position = [ 0.0, 201.8000030517578, 0.0 ]
-    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
-    scale = [ 1.0, 1.0, 1.0 ]
-
-[[world.entities]]
 guid = 'c79b5e65a33dd0f2'
 
     [world.entities.name]
     name = 'Characters'
-
-[[world.entities]]
-guid = '9cd89996a5e4e5b2'
-
-    [world.entities.name]
-    name = 'Model'
-
-    [world.entities.parent]
-    parent = 'dafbfa85354b48ed'
-
-    [world.entities.template]
-    template = '4e7cca72e3788b96'
-
-    [world.entities.transform]
-    position = [ -0.18239355087280273, 202.48455810546875, 9.537421226501465 ]
-    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
-    scale = [ 1.0, 1.0, 1.0 ]
-
-    [[world.entities.overrides]]
-    part = '17466b72bbc70bf1'
-    tags = [ 'disabled' ]
-
-[[world.entities]]
-guid = '92c9d8c664762e9a'
-
-    [world.entities.name]
-    name = 'Model'
-
-    [world.entities.parent]
-    parent = 'dafbfa85354b48ed'
-
-    [world.entities.template]
-    template = '4e7cca72e3788b96'
-
-    [world.entities.transform]
-    position = [ 2.9713287353515625, 202.6092987060547, 14.092114448547363 ]
-    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
-    scale = [ 1.0, 1.0, 1.0 ]
-
-    [[world.entities.overrides]]
-    part = '17466b72bbc70bf1'
-    tags = [ 'disabled' ]
-
-[[world.entities]]
-guid = 'e692639c92113fb3'
-
-    [world.entities.name]
-    name = 'Model'
-
-    [world.entities.parent]
-    parent = 'dafbfa85354b48ed'
-
-    [world.entities.template]
-    template = '4e7cca72e3788b96'
-
-    [world.entities.transform]
-    position = [ 5.591520309448242, 202.3406524658203, 11.985424995422363 ]
-    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
-    scale = [ 1.0, 1.0, 1.0 ]
-
-    [[world.entities.overrides]]
-    part = '17466b72bbc70bf1'
-    tags = [ 'disabled' ]
-
-[[world.entities]]
-guid = '2a5b59c5ecedf780'
-
-    [world.entities.name]
-    name = 'Model'
-
-    [world.entities.parent]
-    parent = 'dafbfa85354b48ed'
-
-    [world.entities.template]
-    template = '4e7cca72e3788b96'
-
-    [world.entities.transform]
-    position = [ -7.798454761505127, 203.1219024658203, 13.222355842590332 ]
-    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
-    scale = [ 1.0, 1.0, 1.0 ]
-
-    [[world.entities.overrides]]
-    part = '17466b72bbc70bf1'
-    tags = [ 'disabled' ]
-
-[[world.entities]]
-guid = 'd53b602528104a74'
-
-    [world.entities.name]
-    name = 'Model'
-
-    [world.entities.parent]
-    parent = 'dafbfa85354b48ed'
-
-    [world.entities.template]
-    template = '4e7cca72e3788b96'
-
-    [world.entities.transform]
-    position = [ 5.611476898193359, 202.20022583007812, 10.188243865966797 ]
-    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
-    scale = [ 1.0, 1.0, 1.0 ]
-
-    [[world.entities.overrides]]
-    part = '17466b72bbc70bf1'
-    tags = [ 'disabled' ]
-
-[[world.entities]]
-guid = '59d102133426be2b'
-
-    [world.entities.name]
-    name = 'Model'
-
-    [world.entities.parent]
-    parent = 'dafbfa85354b48ed'
-
-    [world.entities.template]
-    template = '4e7cca72e3788b96'
-
-    [world.entities.transform]
-    position = [ 4.626292705535889, 202.17706298828125, 8.061522483825684 ]
-    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
-    scale = [ 1.0, 1.0, 1.0 ]
-
-    [[world.entities.overrides]]
-    part = '17466b72bbc70bf1'
-    tags = [ 'disabled' ]
-
-[[world.entities]]
-guid = '0abea31dda20073c'
-
-    [world.entities.name]
-    name = 'Model'
-
-    [world.entities.parent]
-    parent = 'dafbfa85354b48ed'
-
-    [world.entities.template]
-    template = '4e7cca72e3788b96'
-
-    [world.entities.transform]
-    position = [ 4.562999248504639, 203.1511993408203, 20.51991081237793 ]
-    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
-    scale = [ 1.0, 1.0, 1.0 ]
-
-    [[world.entities.overrides]]
-    part = '17466b72bbc70bf1'
-    tags = [ 'disabled' ]
-
-[[world.entities]]
-guid = 'b9a66aab7b4ed91a'
-
-    [world.entities.name]
-    name = 'Model'
-
-    [world.entities.parent]
-    parent = 'dafbfa85354b48ed'
-
-    [world.entities.template]
-    template = '4e7cca72e3788b96'
-
-    [world.entities.transform]
-    position = [ -2.7847514152526855, 202.8140106201172, 12.445793151855469 ]
-    rotation = [ 0.004362408071756363, 0.0, 0.0, 0.9999905824661255 ]
-    scale = [ 1.0, 0.9999997615814209, 0.9999997615814209 ]
-
-    [[world.entities.overrides]]
-    part = '17466b72bbc70bf1'
-    tags = [ 'disabled' ]
-
-[[world.entities]]
-guid = '7a2bc8fbd8406210'
-
-    [world.entities.name]
-    name = 'Model'
-
-    [world.entities.parent]
-    parent = 'dafbfa85354b48ed'
-
-    [world.entities.template]
-    template = '4e7cca72e3788b96'
-
-    [world.entities.transform]
-    position = [ -1.4793248176574707, 202.95687866210938, 14.98694133758545 ]
-    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
-    scale = [ 1.0, 1.0, 1.0 ]
-
-    [[world.entities.overrides]]
-    part = '17466b72bbc70bf1'
-    tags = [ 'disabled' ]
-
-[[world.entities]]
-guid = '62ebf027050d3f7f'
-
-    [world.entities.name]
-    name = 'Model'
-
-    [world.entities.parent]
-    parent = 'dafbfa85354b48ed'
-
-    [world.entities.template]
-    template = '4e7cca72e3788b96'
-
-    [world.entities.transform]
-    position = [ 0.42303895950317383, 202.32313537597656, 7.8977813720703125 ]
-    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
-    scale = [ 1.0, 1.0, 1.0 ]
-
-    [[world.entities.overrides]]
-    part = '17466b72bbc70bf1'
-    tags = [ 'disabled' ]
-
-[[world.entities]]
-guid = 'dafbfa85354b48ed'
-tags = [ 'disabled' ]
-
-    [world.entities.name]
-    name = 'Folder'
