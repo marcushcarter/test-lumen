@@ -1,0 +1,11 @@
+[asset]
+guid = 'c358ec7603f39bb0'
+type = 5
+version = 1
+
+[import]
+source = 'D:/Dev/Assets/UE5 ALS Project/Meshes/SKM_Echo_Lumen.FBX'
+
+[skeleton]
+fingerprint = '81f9beba7824904d'
+joints = 122

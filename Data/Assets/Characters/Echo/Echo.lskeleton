@@ -1,0 +1,11 @@
+[asset]
+guid = 'f7fb7bf2c6059013'
+type = 5
+version = 1
+
+[import]
+source = 'D:/Dev/Assets/UE5 ALS Project/Meshes/Echo.FBX'
+
+[skeleton]
+fingerprint = 'a193f27113862a49'
+joints = 181

@@ -1,0 +1,10 @@
+[asset]
+guid = '278c824147657a34'
+type = 4
+version = 1
+
+[material]
+alpha_cutoff = 0.5
+alpha_mode = 'Opaque'
+mask_texture = ''
+two_sided = true
