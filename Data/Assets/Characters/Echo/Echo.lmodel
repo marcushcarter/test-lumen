@@ -1,12 +1,12 @@
 [asset]
-guid = 'f0fc085e5f0b2fd7'
+guid = '88f0e56343869232'
 type = 3
 version = 1
 
 [import]
 mode = 'mesh_only'
-source = 'D:/Dev/Assets/UE5 ALS Project/Meshes/Echo.FBX'
+source = 'D:/Dev/Assets/UE5 ALS Project/Characters/Echo_Cloth.FBX'
 
 [model]
-materials = [ '', '', '', '', '', '', '', '', '', '278c824147657a34' ]
-mesh = '8c72ffced3cb6aa1'
+materials = [ '', '', '', '', '', '', '', '', '', 'bcc179023a555618' ]
+mesh = '9d21561e391f8765'

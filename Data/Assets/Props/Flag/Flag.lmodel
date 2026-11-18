@@ -1,0 +1,12 @@
+[asset]
+guid = 'f351962d2c83f784'
+type = 3
+version = 1
+
+[import]
+mode = 'mesh_only'
+source = 'D:/Dev/Assets/Meshes/flag_cloth.fbx'
+
+[model]
+materials = [ '', 'bcc179023a555618' ]
+mesh = '8125ac692aa3d175'

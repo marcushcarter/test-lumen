@@ -7,7 +7,7 @@ version = 1
 collision_error = 0.019999999552965164
 collision_exclude_masked = true
 collision_min_feature = 0.15000000596046448
-collision_type = 'mesh'
+collision_type = 'shapes'
 dag_level = 'clustered_dag'
 group_size = 8
 load_skeleton = true
@@ -20,4 +20,5 @@ source = 'D:/Dev/Assets/UE5 ALS Project/Meshes/AnimMan.FBX'
 translation = [ 0.0, 0.0, 0.0 ]
 
 [mesh]
+collision = false
 skinned = true
