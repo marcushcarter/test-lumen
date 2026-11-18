@@ -1,0 +1,14 @@
+[asset]
+guid = '02c939ee19a87d84'
+type = 4
+version = 1
+
+[import]
+name = 'Pavement_Cobblestone_01_BLENDSHADER'
+source = 'D:/Dev/Assets/Meshes/Expiremental/Bistro_v5_2/Bistro_v5_2/BistroExterior.fbx'
+
+[material]
+alpha_cutoff = 0.5
+alpha_mode = 'Opaque'
+mask_texture = ''
+two_sided = false

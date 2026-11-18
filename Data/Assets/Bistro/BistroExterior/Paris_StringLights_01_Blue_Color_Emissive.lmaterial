@@ -1,0 +1,14 @@
+[asset]
+guid = 'afdce32045a1c7f9'
+type = 4
+version = 1
+
+[import]
+name = 'Paris_StringLights_01_Blue_Color_Emissive'
+source = 'D:/Dev/Assets/Meshes/Expiremental/Bistro_v5_2/Bistro_v5_2/BistroExterior.fbx'
+
+[material]
+alpha_cutoff = 0.5
+alpha_mode = 'Opaque'
+mask_texture = ''
+two_sided = false

@@ -1,0 +1,14 @@
+[asset]
+guid = '7bc77fccf1f8233f'
+type = 4
+version = 1
+
+[import]
+name = 'Wall_Lamp'
+source = 'D:/Dev/Assets/Meshes/Expiremental/Bistro_v5_2/Bistro_v5_2/BistroInterior.fbx'
+
+[material]
+alpha_cutoff = 0.5
+alpha_mode = 'Opaque'
+mask_texture = ''
+two_sided = false

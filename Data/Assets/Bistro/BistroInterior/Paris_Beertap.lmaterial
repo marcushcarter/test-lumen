@@ -1,0 +1,14 @@
+[asset]
+guid = '7e5c18b1bbbc55c4'
+type = 4
+version = 1
+
+[import]
+name = 'Paris_Beertap'
+source = 'D:/Dev/Assets/Meshes/Expiremental/Bistro_v5_2/Bistro_v5_2/BistroInterior.fbx'
+
+[material]
+alpha_cutoff = 0.5
+alpha_mode = 'Opaque'
+mask_texture = ''
+two_sided = false

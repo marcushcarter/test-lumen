@@ -1,0 +1,14 @@
+[asset]
+guid = '03fec65b081a2183'
+type = 4
+version = 1
+
+[import]
+name = 'Paris_Table_cloth_01'
+source = 'D:/Dev/Assets/Meshes/Expiremental/Bistro_v5_2/Bistro_v5_2/BistroInterior.fbx'
+
+[material]
+alpha_cutoff = 0.5
+alpha_mode = 'Opaque'
+mask_texture = ''
+two_sided = false

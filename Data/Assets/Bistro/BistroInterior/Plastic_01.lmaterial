@@ -1,0 +1,14 @@
+[asset]
+guid = '5aa826dc92e7f32c'
+type = 4
+version = 1
+
+[import]
+name = 'Plastic_01'
+source = 'D:/Dev/Assets/Meshes/Expiremental/Bistro_v5_2/Bistro_v5_2/BistroInterior.fbx'
+
+[material]
+alpha_cutoff = 0.5
+alpha_mode = 'Opaque'
+mask_texture = ''
+two_sided = false

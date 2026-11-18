@@ -1,0 +1,18 @@
+[animation]
+duration = 100.0
+frames = 3001
+loop = true
+skeleton = '0000000000000000'
+tracks = 14
+
+[asset]
+guid = '020843efc45a9da4'
+type = 6
+version = 1
+
+[import]
+clip = 'Take 001'
+rotation = [ 0.0, 0.0, 0.0 ]
+scale = 1.0
+source = 'D:/Dev/Assets/Meshes/Expiremental/Bistro_v5_2/Bistro_v5_2/BistroExterior.fbx'
+translation = [ 0.0, 0.0, 0.0 ]

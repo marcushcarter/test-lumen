@@ -1,0 +1,14 @@
+[asset]
+guid = '883e15dcc738c0f1'
+type = 4
+version = 1
+
+[import]
+name = 'Paris_Wall_Bulb_Light'
+source = 'D:/Dev/Assets/Meshes/Expiremental/Bistro_v5_2/Bistro_v5_2/BistroInterior.fbx'
+
+[material]
+alpha_cutoff = 0.5
+alpha_mode = 'Opaque'
+mask_texture = ''
+two_sided = false

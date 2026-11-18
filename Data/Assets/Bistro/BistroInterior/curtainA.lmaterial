@@ -1,0 +1,14 @@
+[asset]
+guid = '9a9dbb2165539914'
+type = 4
+version = 1
+
+[import]
+name = 'curtainA'
+source = 'D:/Dev/Assets/Meshes/Expiremental/Bistro_v5_2/Bistro_v5_2/BistroInterior.fbx'
+
+[material]
+alpha_cutoff = 0.5
+alpha_mode = 'Opaque'
+mask_texture = ''
+two_sided = false

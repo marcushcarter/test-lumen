@@ -1,0 +1,14 @@
+[asset]
+guid = '6e8075a14e58dbaf'
+type = 4
+version = 1
+
+[import]
+name = 'MASTER_Glass_Exterior'
+source = 'D:/Dev/Assets/Meshes/Expiremental/Bistro_v5_2/Bistro_v5_2/BistroExterior.fbx'
+
+[material]
+alpha_cutoff = 0.5
+alpha_mode = 'Opaque'
+mask_texture = ''
+two_sided = false

@@ -1,0 +1,14 @@
+[asset]
+guid = '3eb0a2b6be430d41'
+type = 4
+version = 1
+
+[import]
+name = 'MASTER_Interior_01_Wooden_stuco'
+source = 'D:/Dev/Assets/Meshes/Expiremental/Bistro_v5_2/Bistro_v5_2/BistroInterior.fbx'
+
+[material]
+alpha_cutoff = 0.5
+alpha_mode = 'Opaque'
+mask_texture = ''
+two_sided = false

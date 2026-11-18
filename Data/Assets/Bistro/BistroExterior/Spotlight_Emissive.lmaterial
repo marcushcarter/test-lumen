@@ -1,0 +1,14 @@
+[asset]
+guid = 'dae54662a19f9f0e'
+type = 4
+version = 1
+
+[import]
+name = 'Spotlight_Emissive'
+source = 'D:/Dev/Assets/Meshes/Expiremental/Bistro_v5_2/Bistro_v5_2/BistroExterior.fbx'
+
+[material]
+alpha_cutoff = 0.5
+alpha_mode = 'Opaque'
+mask_texture = ''
+two_sided = false

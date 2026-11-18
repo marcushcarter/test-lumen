@@ -1,0 +1,14 @@
+[asset]
+guid = '1ff8df76d2b70a3c'
+type = 4
+version = 1
+
+[import]
+name = 'Foliage_Bux_Hedges46.DoubleSided'
+source = 'D:/Dev/Assets/Meshes/Expiremental/Bistro_v5_2/Bistro_v5_2/BistroExterior.fbx'
+
+[material]
+alpha_cutoff = 0.5
+alpha_mode = 'Opaque'
+mask_texture = ''
+two_sided = false

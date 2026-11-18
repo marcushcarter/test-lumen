@@ -1,0 +1,14 @@
+[asset]
+guid = '69088b563de53bd7'
+type = 4
+version = 1
+
+[import]
+name = 'Banner_Metal'
+source = 'D:/Dev/Assets/Meshes/Expiremental/Bistro_v5_2/Bistro_v5_2/BistroExterior.fbx'
+
+[material]
+alpha_cutoff = 0.5
+alpha_mode = 'Opaque'
+mask_texture = ''
+two_sided = false

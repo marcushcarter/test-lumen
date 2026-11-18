@@ -1,0 +1,14 @@
+[asset]
+guid = 'dbf43b42e3d439b8'
+type = 4
+version = 1
+
+[import]
+name = 'Paris_LiquorBottle_01_Glass_Wine'
+source = 'D:/Dev/Assets/Meshes/Expiremental/Bistro_v5_2/Bistro_v5_2/BistroInterior.fbx'
+
+[material]
+alpha_cutoff = 0.5
+alpha_mode = 'Opaque'
+mask_texture = ''
+two_sided = false

@@ -74,13 +74,13 @@ upperarm_bone_r = 'upperarm_r'
     rotate_left = '038c64e3de219c5c'
     rotate_right = '549e536964112aa1'
     rotation_rate = 8.0
-    run_speed = 3.0
+    run_speed = 2.0
     sprint_speed = 3.0
     turn_left_180 = 'd242594abc7ac48b'
     turn_left_90 = '4b7d61a5af85e611'
     turn_right_180 = '150daa7758464fc0'
     turn_right_90 = '3546acd3cba3de4a'
-    walk_speed = 1.5
+    walk_speed = 2.0
 
     [locomotion.standing]
     acceleration = 10.0
