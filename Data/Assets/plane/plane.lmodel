@@ -1,0 +1,12 @@
+[asset]
+guid = '02916bb79a88bbd9'
+type = 3
+version = 1
+
+[import]
+mode = 'full'
+source = 'D:/Dev/Assets/Meshes/Primitives/plane.obj'
+
+[model]
+materials = [ '13a14d2242563a21' ]
+mesh = 'ac27bb8390576abe'

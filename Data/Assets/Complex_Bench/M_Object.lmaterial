@@ -1,0 +1,14 @@
+[asset]
+guid = '40090597b9b77d96'
+type = 4
+version = 1
+
+[import]
+name = 'M_Object'
+source = 'D:/Dev/Assets/UE5 ALS Project/Environment/Complex_Bench.FBX'
+
+[material]
+alpha_cutoff = 0.5
+alpha_mode = 'Opaque'
+mask_texture = ''
+two_sided = false
