@@ -1,0 +1,19 @@
+[asset]
+guid = '691390c2b70a52d9'
+type = 10
+version = 1
+
+[import]
+source = 'D:/Dev/Assets/Textures/Height Maps/terrain_0p1m.png'
+source_bits = 16
+source_height = 600
+source_width = 260
+
+[terrain]
+height_max = 2.2100000381469727
+height_min = -4.650000095367432
+samples_x = 260
+samples_y = 600
+spacing = 0.10000000149011612
+tiles_x = 2
+tiles_y = 3
