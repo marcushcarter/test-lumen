@@ -38,7 +38,7 @@ vorticity = 1.600000023841858
 guid = '096bed9cdf28f551'
 
     [world.entities.name]
-    name = 'Entity'
+    name = 'source'
 
     [world.entities.transform]
     position = [ -2.1417713165283203, -0.43799999356269836, -30.160812377929688 ]
