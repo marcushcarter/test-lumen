@@ -1,10 +1,10 @@
 [asset]
-guid = '691390c2b70a52d9'
+guid = 'ad585663151f7707'
 type = 10
 version = 1
 
 [import]
-source = 'D:/Dev/Assets/Textures/Height Maps/terrain_0p1m.png'
+source = 'D:/Dev/Assets/Textures/Height Maps/terrain_rocks_0p1m.png'
 source_bits = 16
 source_height = 600
 source_width = 260

@@ -18,25 +18,20 @@ player_shadow = true
 terrain = '7ce77e3e02bc498b'
 
 [world.water]
-bed_probe = 10.0
-buoyancy = true
+bake = '16194900bfefc53f'
+bake_time = 120.0
+bed_probe = 2.5
+caustics = true
 cell_size = 0.25
 cfl_limit = 0.44999998807907104
-coarse_radius = 64.0
-coarse_ratio = 4
-coarse_substeps = 1
-debug_radius = 512.0
-drag = 1.0
-enabled = true
 flux_depth_cap = 1.0
 foam_decay = 0.8999999761581421
 foam_gain = 2.0
-lod_error = 0.0010000000474974513
-manning = 0.03200000151991844
 push_water = true
-sim_radius = 48.0
+render = true
+sim_radius = 100.0
+simulate = true
 substeps = 2
-vortex_min_depth = 0.07999999821186066
 vorticity = 1.600000023841858
 
 [[world.entities]]
@@ -49,12 +44,12 @@ guid = '0c98873ed3ce7624'
     parent = '725eb1cd14fa53e9'
 
     [world.entities.transform]
-    position = [ -0.5646586418151855, 7.975436210632324, -29.116193771362305 ]
+    position = [ -0.5646586418151855, 5.829737186431885, -29.116193771362305 ]
     rotation = [ 0.0, 0.0, 0.0, 1.0 ]
     scale = [ 3.230426788330078, 1.382533073425293, 1.0 ]
 
     [world.entities.water_source]
-    flow = 17.350000381469727
+    flow = 3.0
     half_extents = [ 1.0, 1.0, 1.0 ]
     type = 0
 
@@ -82,9 +77,9 @@ tags = [ 'static' ]
     parent = '99b94afdb3905275'
 
     [world.entities.transform]
-    position = [ 1.5462045669555664, 1.2256999015808105, 13.480013847351074 ]
-    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
-    scale = [ 1.0, 1.0, 1.0 ]
+    position = [ 1.2476863861083984, 1.5792341232299805, 13.480013847351074 ]
+    rotation = [ 0.0, -0.25478607416152954, 0.0, 0.9669974446296692 ]
+    scale = [ 0.9999997019767761, 1.0, 0.9999997019767761 ]
 
 [[world.entities]]
 guid = '5769f15c3e2b2dd1'
@@ -153,3 +148,59 @@ guid = '725eb1cd14fa53e9'
 
     [world.entities.name]
     name = 'Water Sim'
+
+[[world.entities]]
+guid = '716ae9d450477ae8'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = '5d9a9d2d9f2694e2'
+    tint = [ 1.0, 1.0, 1.0, 1.0 ]
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = '99b94afdb3905275'
+
+    [world.entities.transform]
+    position = [ -3.001448154449463, 6.918207168579102, -15.985841751098633 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 0.15561769902706146, 0.15561769902706146, 0.15561769902706146 ]
+
+[[world.entities]]
+guid = '3e7f13306d63e27c'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.model]
+    model = '5d9a9d2d9f2694e2'
+    tint = [ 1.0, 1.0, 1.0, 1.0 ]
+
+    [world.entities.name]
+    name = 'Model'
+
+    [world.entities.parent]
+    parent = '99b94afdb3905275'
+
+    [world.entities.transform]
+    position = [ 0.5541362762451172, 6.942538261413574, -23.32921600341797 ]
+    rotation = [ 0.0, 0.0, 0.1305263638496399, 0.9914448261260986 ]
+    scale = [ 0.24879589676856995, 0.24879589676856995, 0.24879589676856995 ]
