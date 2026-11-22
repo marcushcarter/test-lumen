@@ -38,10 +38,7 @@ vorticity = 1.600000023841858
 guid = '0c98873ed3ce7624'
 
     [world.entities.name]
-    name = 'Entity'
-
-    [world.entities.parent]
-    parent = '725eb1cd14fa53e9'
+    name = 'source'
 
     [world.entities.transform]
     position = [ -0.5646586418151855, 5.829737186431885, -29.116193771362305 ]
@@ -71,10 +68,7 @@ tags = [ 'static' ]
     tint = [ 1.0, 1.0, 1.0, 1.0 ]
 
     [world.entities.name]
-    name = 'Model'
-
-    [world.entities.parent]
-    parent = '99b94afdb3905275'
+    name = 'boulder'
 
     [world.entities.transform]
     position = [ 1.2476863861083984, 1.5792341232299805, 13.480013847351074 ]
@@ -99,10 +93,7 @@ tags = [ 'static' ]
     tint = [ 1.0, 1.0, 1.0, 1.0 ]
 
     [world.entities.name]
-    name = 'Model'
-
-    [world.entities.parent]
-    parent = '99b94afdb3905275'
+    name = 'boulder'
 
     [world.entities.transform]
     position = [ 1.6890058517456055, 6.2935895919799805, -7.425631046295166 ]
@@ -127,27 +118,12 @@ tags = [ 'static' ]
     tint = [ 1.0, 1.0, 1.0, 1.0 ]
 
     [world.entities.name]
-    name = 'Model'
-
-    [world.entities.parent]
-    parent = '99b94afdb3905275'
+    name = 'boulder'
 
     [world.entities.transform]
     position = [ -3.950594902038574, 6.682648658752441, -8.154438018798828 ]
     rotation = [ 0.0, 0.46970292925834656, 0.0, 0.8828245401382446 ]
     scale = [ 0.7020699977874756, 0.6000000238418579, 0.7904257774353027 ]
-
-[[world.entities]]
-guid = '99b94afdb3905275'
-
-    [world.entities.name]
-    name = 'Environment'
-
-[[world.entities]]
-guid = '725eb1cd14fa53e9'
-
-    [world.entities.name]
-    name = 'Water Sim'
 
 [[world.entities]]
 guid = '716ae9d450477ae8'
@@ -167,10 +143,7 @@ tags = [ 'static' ]
     tint = [ 1.0, 1.0, 1.0, 1.0 ]
 
     [world.entities.name]
-    name = 'Model'
-
-    [world.entities.parent]
-    parent = '99b94afdb3905275'
+    name = 'boulder'
 
     [world.entities.transform]
     position = [ -3.001448154449463, 6.918207168579102, -15.985841751098633 ]
@@ -195,10 +168,7 @@ tags = [ 'static' ]
     tint = [ 1.0, 1.0, 1.0, 1.0 ]
 
     [world.entities.name]
-    name = 'Model'
-
-    [world.entities.parent]
-    parent = '99b94afdb3905275'
+    name = 'boulder'
 
     [world.entities.transform]
     position = [ 0.5541362762451172, 6.942538261413574, -23.32921600341797 ]
