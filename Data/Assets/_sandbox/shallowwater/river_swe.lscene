@@ -21,22 +21,17 @@ terrain = 'ad585663151f7707'
 bake = '3f3cb69c678b485c'
 bake_time = 120.0
 bed_probe = 10.0
-buoyancy = true
 caustics = true
 cell_size = 0.25
 cfl_limit = 0.44999998807907104
-drag = 1.0
 flux_depth_cap = 1.0
 foam_decay = 0.8999999761581421
 foam_gain = 2.0
-lod_error = 0.0010000000474974513
-manning = 0.03200000151991844
 push_water = true
 render = true
 sim_radius = 48.0
 simulate = true
 substeps = 2
-vortex_min_depth = 0.07999999821186066
 vorticity = 1.600000023841858
 
 [[world.entities]]
