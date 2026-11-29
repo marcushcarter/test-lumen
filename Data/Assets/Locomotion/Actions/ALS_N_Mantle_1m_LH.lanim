@@ -1,0 +1,182 @@
+[animation]
+duration = 1.5
+frames = 46
+loop = true
+skeleton = '08b828a37e6f5f1d'
+tracks = 68
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'BasePose_CLF'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 1.0 ] ]
+    name = 'BasePose_N'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Dummy'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Enable_FootIK_L'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Enable_FootIK_R'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Enable_HandIK_L'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Enable_HandIK_R'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Enable_SpineRotation'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Enable_Transition'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Feet_Crossing'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Feet_Position'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'FootLock_L'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'FootLock_R'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'HipOrientation_Bias'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Arm_L'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Arm_L_Add'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Arm_L_LS'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Arm_R'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Arm_R_Add'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Arm_R_LS'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Hand_L'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Hand_R'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Head'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Head_Add'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Legs'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Pelvis'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Spine'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Spine_Add'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Mask_AimOffset'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Mask_FootstepSound'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Mask_LandPrediction'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Mask_Lean'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Mask_Sprint'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'RotationAmount'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'VB Stop_Target'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'VB root_root'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Weight_Gait'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Weight_InAir'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'YawOffset'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'ik_foot_root'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'root'
+
+[asset]
+guid = '4d5320d0934777e4'
+type = 6
+version = 1
+
+[import]
+clip = 'Unreal Take'
+rotation = [ -90.0, 0.0, 0.0 ]
+scale = 1.0
+source = 'D:/Dev/Assets/Locomotion/Animations/Actions/ALS_N_Mantle_1m_LH.FBX'
+translation = [ 0.0, 0.0, 0.0 ]

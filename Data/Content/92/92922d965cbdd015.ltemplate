@@ -1,0 +1,77 @@
+[asset]
+guid = '92922d965cbdd015'
+type = 11
+version = 1
+
+[template]
+root = 'e203ed311fc8b869'
+
+    [[template.entities]]
+    guid = 'e203ed311fc8b869'
+
+        [template.entities.attention_point]
+        enabled = true
+        head = true
+        offset = [ 0.0, 0.0, 0.0 ]
+        priority = 0.5
+        radius = 12.0
+
+        [template.entities.camera]
+        actions_third_person = true
+        distance = 3.0
+        eye_offset = [ 0.0, 0.07999999821186066, 0.11999999731779099 ]
+        fp_pitch_max = 85.0
+        fp_pitch_min = -85.0
+        head_bone = ''
+        hide_head = true
+        pitch_max = 60.0
+        pitch_min = -70.0
+        pivot_height = 1.600000023841858
+        radius = 0.20000000298023224
+        shoulder = 0.3499999940395355
+        type = 1
+
+        [template.entities.character]
+        set = 'b36a750e5dcce283'
+
+        [template.entities.look_at]
+        camera_weight = 0.0
+        pitch_max = 60.0
+        speed = 5.0
+        split = [ 0.30000001192092896, 0.30000001192092896, 0.4000000059604645 ]
+        turn_speed = 180.0
+        yaw_max = 70.0
+
+        [template.entities.mesh]
+        mesh = '26a5dbd4143edbcc'
+        tint = [ 0.5191256999969482, 0.5506585836410522, 1.0, 1.0 ]
+
+        [template.entities.movement]
+        acceleration = 12.0
+        air_control = 0.25
+        brake = 25.0
+        crouch_height = 1.2000000476837158
+        crouch_speed = 1.399999976158142
+        deceleration = 12.0
+        height = 1.7999999523162842
+        jump_height = 1.100000023841858
+        max_slope = 50.0
+        player = true
+        radius = 0.30000001192092896
+        redirect_rate = 540.0
+        responsiveness = 0.6499999761581421
+        run_speed = 4.199999809265137
+        sprint_speed = 6.800000190734863
+        step_up = 0.44999998807907104
+        strafe = true
+        turn_rate = 720.0
+        walk_speed = 1.75
+        wander = false
+
+        [template.entities.name]
+        name = 'player'
+
+        [template.entities.transform]
+        position = [ 0.0, 0.0, 0.0 ]
+        rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+        scale = [ 1.0, 1.0, 1.0 ]

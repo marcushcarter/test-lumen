@@ -1,0 +1,256 @@
+[animation]
+duration = 1.1666666269302368
+frames = 36
+loop = true
+skeleton = '08b828a37e6f5f1d'
+tracks = 68
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'BasePose_CLF'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'BasePose_N'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Dummy'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Enable_FootIK_L'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Enable_FootIK_R'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Enable_HandIK_L'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Enable_HandIK_R'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Enable_SpineRotation'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Enable_Transition'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Feet_Crossing'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Feet_Position'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'FootLock_L'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'FootLock_R'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'HipOrientation_Bias'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Arm_L'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Arm_L_Add'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Arm_L_LS'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Arm_R'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Arm_R_Add'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Arm_R_LS'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Hand_L'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Hand_R'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Head'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Head_Add'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Legs'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Pelvis'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Spine'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Spine_Add'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Mask_AimOffset'
+
+    [[animation.source_curves]]
+    keys = [
+        [ 0.0, 1.0 ],
+        [ 0.03333333507180214, 1.0 ],
+        [ 0.06666667014360428, 1.0 ],
+        [ 0.10000000149011612, 1.0 ],
+        [ 0.13333334028720856, 1.0 ],
+        [ 0.1666666716337204, 1.0 ],
+        [ 0.20000000298023224, 1.0 ],
+        [ 0.23333333432674408, 0.9959915280342102 ],
+        [ 0.2666666805744171, 0.9838509559631348 ],
+        [ 0.30000001192092896, 0.9634055495262146 ],
+        [ 0.3333333432674408, 0.9344825148582458 ],
+        [ 0.36666667461395264, 0.896909236907959 ],
+        [ 0.4000000059604645, 0.8505128026008606 ],
+        [ 0.4333333373069763, 0.7951207160949707 ],
+        [ 0.46666666865348816, 0.7305601239204407 ],
+        [ 0.5, 0.6566581726074219 ],
+        [ 0.5333333611488342, 0.5732421278953552 ],
+        [ 0.5666666626930237, 0.48013967275619507 ],
+        [ 0.6000000238418579, 0.3771773874759674 ],
+        [ 0.6333333253860474, 0.2641834318637848 ],
+        [ 0.6666666865348816, 0.14098404347896576 ],
+        [ 0.699999988079071, 0.0074073923751711845 ],
+        [ 0.7333333492279053, -1.766052304397192e-09 ],
+        [ 0.7666666507720947, -8.421206855558174e-16 ],
+        [ 0.800000011920929, 0.0 ],
+        [ 0.8333333134651184, 0.0 ],
+        [ 0.8666666746139526, 0.0 ],
+        [ 0.8999999761581421, 0.0 ],
+        [ 0.9333333373069763, 0.0 ],
+        [ 0.9666666388511658, 0.0 ],
+        [ 1.0, 0.0 ],
+        [ 1.0333333015441895, 0.0 ],
+        [ 1.0666667222976685, 0.0 ],
+        [ 1.100000023841858, 0.0 ],
+        [ 1.1333333253860474, 0.0 ],
+        [ 1.1666666269302368, 0.0 ]
+    ]
+    name = 'Mask_FootstepSound'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Mask_LandPrediction'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Mask_Lean'
+
+    [[animation.source_curves]]
+    keys = [
+        [ 0.0, 1.0 ],
+        [ 0.03333333507180214, 1.0 ],
+        [ 0.06666667014360428, 1.0 ],
+        [ 0.10000000149011612, 1.0 ],
+        [ 0.13333334028720856, 1.0 ],
+        [ 0.1666666716337204, 1.0 ],
+        [ 0.20000000298023224, 1.0 ],
+        [ 0.23333333432674408, 0.9872592687606812 ],
+        [ 0.2666666805744171, 0.9514073729515076 ],
+        [ 0.30000001192092896, 0.8959999680519104 ],
+        [ 0.3333333432674408, 0.8245925903320312 ],
+        [ 0.36666667461395264, 0.7407407164573669 ],
+        [ 0.4000000059604645, 0.6480000019073486 ],
+        [ 0.4333333373069763, 0.5499259233474731 ],
+        [ 0.46666666865348816, 0.45007410645484924 ],
+        [ 0.5, 0.351999968290329 ],
+        [ 0.5333333611488342, 0.25925907492637634 ],
+        [ 0.5666666626930237, 0.17540739476680756 ],
+        [ 0.6000000238418579, 0.10399986803531647 ],
+        [ 0.6333333253860474, 0.048592593520879745 ],
+        [ 0.6666666865348816, 0.01274070143699646 ],
+        [ 0.699999988079071, 2.2782176145597077e-09 ],
+        [ 0.7333333492279053, 0.0 ],
+        [ 0.7666666507720947, 0.0 ],
+        [ 0.800000011920929, 0.0 ],
+        [ 0.8333333134651184, 0.0 ],
+        [ 0.8666666746139526, 0.0 ],
+        [ 0.8999999761581421, 0.0 ],
+        [ 0.9333333373069763, 0.0 ],
+        [ 0.9666666388511658, 0.0 ],
+        [ 1.0, 0.0 ],
+        [ 1.0333333015441895, 0.0 ],
+        [ 1.0666667222976685, 0.0 ],
+        [ 1.100000023841858, 0.0 ],
+        [ 1.1333333253860474, 0.0 ],
+        [ 1.1666666269302368, 0.0 ]
+    ]
+    name = 'Mask_Sprint'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'RotationAmount'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'VB Stop_Target'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'VB root_root'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Weight_Gait'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Weight_InAir'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'YawOffset'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'ik_foot_root'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'root'
+
+[asset]
+guid = 'b7f2dfdca94a76e5'
+type = 6
+version = 1
+
+[import]
+clip = 'Unreal Take'
+rotation = [ -90.0, 0.0, 0.0 ]
+scale = 1.0
+source = 'D:/Dev/Assets/Locomotion/Animations/Base/InAir/ALS_N_Land_Heavy_Additive.FBX'
+translation = [ 0.0, 0.0, 0.0 ]

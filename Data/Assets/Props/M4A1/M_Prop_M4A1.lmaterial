@@ -1,0 +1,15 @@
+[asset]
+guid = '8bded940ac4dbbdf'
+type = 4
+version = 1
+
+[import]
+name = 'M_Prop_M4A1'
+source = 'D:/Dev/Assets/UE5 ALS Project/Props/M4A1.FBX'
+
+[material]
+alpha_cutoff = 0.5
+alpha_mode = 'Opaque'
+color = [ 0.9999999403953552, 0.845221221446991, 0.24780049920082092 ]
+mask_texture = ''
+two_sided = false

@@ -1,0 +1,63 @@
+[asset]
+guid = 'ae30bac5063754d5'
+type = 11
+version = 1
+
+[template]
+root = '4c103672b9abb1de'
+
+    [[template.entities]]
+    guid = '4c103672b9abb1de'
+
+        [template.entities.attention_point]
+        enabled = true
+        head = true
+        offset = [ 0.0, 0.0, 0.0 ]
+        priority = 0.5
+        radius = 12.0
+
+        [template.entities.character]
+        set = 'b36a750e5dcce283'
+
+        [template.entities.look_at]
+        camera_weight = 0.0
+        pitch_max = 60.0
+        speed = 5.0
+        split = [ 0.30000001192092896, 0.30000001192092896, 0.4000000059604645 ]
+        turn_speed = 180.0
+        yaw_max = 70.0
+
+        [template.entities.mesh]
+        mesh = '08b828a37e6f5f1d'
+        tint = [ 1.0, 1.0, 1.0, 1.0 ]
+
+        [template.entities.movement]
+        acceleration = 10.0
+        air_control = 0.25
+        brake = 25.0
+        crouch_height = 1.2000000476837158
+        crouch_speed = 1.399999976158142
+        deceleration = 12.0
+        height = 1.7999999523162842
+        jump_height = 1.100000023841858
+        mass = 75.0
+        max_slope = 50.0
+        player = false
+        radius = 0.30000001192092896
+        redirect_rate = 450.0
+        responsiveness = 0.5
+        run_speed = 3.75
+        sprint_speed = 6.0
+        step_up = 0.44999998807907104
+        strafe = true
+        turn_rate = 720.0
+        walk_speed = 1.75
+        wander = true
+
+        [template.entities.name]
+        name = 'npc'
+
+        [template.entities.transform]
+        position = [ 0.0, 0.0, 0.0 ]
+        rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+        scale = [ 1.0, 1.0, 1.0 ]

@@ -1,0 +1,549 @@
+[asset]
+guid = '7f7651b713b15793'
+type = 9
+version = 1
+
+[world.environment]
+plain_materials = false
+
+[world.physics]
+gravity = 9.8100004196167
+
+[world.shadows]
+cascade0_shadow = true
+cascade1_shadow = true
+heightfield_shadow = true
+player_shadow = true
+
+[world.terrain]
+terrain = '0adb61edaf2c8286'
+
+[world.water]
+bake = ''
+bake_time = 120.0
+bed_probe = 10.0
+caustics = true
+cell_size = 0.25
+cfl_limit = 0.44999998807907104
+flux_depth_cap = 1.0
+foam_decay = 0.8999999761581421
+foam_gain = 2.0
+push_water = true
+render = true
+sim_radius = 48.0
+simulate = true
+substeps = 2
+vorticity = 1.600000023841858
+
+[[world.entities]]
+guid = 'ee95aff9815189e9'
+
+    [world.entities.name]
+    name = 'npc'
+
+    [world.entities.template]
+    template = 'ae30bac5063754d5'
+
+    [world.entities.transform]
+    position = [ 169.6133270263672, 132.59437561035156, -57.65837478637695 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '41fa111fafbbfb0e'
+tags = [ 'static' ]
+
+    [world.entities.attention_point]
+    enabled = true
+    head = false
+    offset = [ 0.0, 0.0, 0.0 ]
+    priority = 0.6000000238418579
+    radius = 25.0
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.mesh]
+    mesh = '16b794b1cc125c1c'
+    tint = [ 1.0, 1.0, 1.0, 1.0 ]
+
+    [world.entities.name]
+    name = 'statue'
+
+    [world.entities.transform]
+    position = [ 5.0516510009765625, 121.26005554199219, -5.752167701721191 ]
+    rotation = [ 0.0, 0.8599637150764465, 0.0, -0.5103551745414734 ]
+    scale = [ 0.2500007450580597, 0.25, 0.2500007450580597 ]
+
+[[world.entities]]
+guid = '1954ea79ba1938aa'
+
+    [world.entities.attention_point]
+    enabled = true
+    head = true
+    offset = [ 0.0, 0.0, 0.0 ]
+    priority = 0.5
+    radius = 12.0
+
+    [world.entities.character]
+    set = 'b36a750e5dcce283'
+
+    [world.entities.look_at]
+    camera_weight = 0.0
+    pitch_max = 60.0
+    speed = 5.0
+    split = [ 0.30000001192092896, 0.30000001192092896, 0.4000000059604645 ]
+    turn_speed = 180.0
+    yaw_max = 70.0
+
+    [world.entities.mesh]
+    mesh = '08b828a37e6f5f1d'
+    tint = [ 0.0, 1.0, 0.3606557846069336, 1.0 ]
+
+    [world.entities.movement]
+    acceleration = 10.0
+    air_control = 0.25
+    brake = 25.0
+    crouch_height = 1.2000000476837158
+    crouch_speed = 1.399999976158142
+    deceleration = 12.0
+    height = 1.7999999523162842
+    jump_height = 1.100000023841858
+    max_slope = 50.0
+    player = false
+    radius = 0.30000001192092896
+    redirect_rate = 450.0
+    responsiveness = 0.5
+    run_speed = 3.75
+    sprint_speed = 6.0
+    step_up = 0.44999998807907104
+    strafe = false
+    turn_rate = 720.0
+    walk_speed = 1.75
+    wander = true
+
+    [world.entities.name]
+    name = 'npc'
+
+    [world.entities.transform]
+    position = [ 0.0, 118.9000015258789, 3.4000000953674316 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = 'e11263b872973f84'
+
+    [world.entities.attention_point]
+    enabled = true
+    head = false
+    offset = [ 0.0, 0.0, 0.0 ]
+    priority = 0.3499999940395355
+    radius = 5.0
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 2
+    restitution = 0.4300000071525574
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.mesh]
+    mesh = '87f2ff507e988d0d'
+    tint = [ 1.0, 1.0, 1.0, 1.0 ]
+
+    [world.entities.name]
+    name = 'rifle'
+
+    [world.entities.transform]
+    position = [ -2.251585006713867, 120.0033950805664, 1.620453119277954 ]
+    rotation = [ 0.5009127259254456, 0.12612254917621613, -0.15311716496944427, 0.8424575328826904 ]
+    scale = [ 1.000000238418579, 1.0000003576278687, 1.0000003576278687 ]
+
+[[world.entities]]
+guid = '593612bb67380d5d'
+
+    [world.entities.name]
+    name = 'npc'
+
+    [world.entities.parent]
+    parent = 'efe06f2734be4925'
+
+    [world.entities.template]
+    template = 'ae30bac5063754d5'
+
+    [world.entities.transform]
+    position = [ 5.178881645202637, 0.008740901947021484, 2.3805551528930664 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '395de67b41369376'
+
+    [world.entities.name]
+    name = 'npc'
+
+    [world.entities.parent]
+    parent = 'efe06f2734be4925'
+
+    [world.entities.template]
+    template = 'ae30bac5063754d5'
+
+    [world.entities.transform]
+    position = [ 2.0412817001342773, -0.005791664123535156, -0.49956178665161133 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '66a7acf9d3d51813'
+
+    [world.entities.name]
+    name = 'npc'
+
+    [world.entities.parent]
+    parent = 'efe06f2734be4925'
+
+    [world.entities.template]
+    template = 'ae30bac5063754d5'
+
+    [world.entities.transform]
+    position = [ 0.8257392644882202, 0.004643678665161133, -1.6274113655090332 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '2802990a34c64ed2'
+
+    [world.entities.name]
+    name = 'npc'
+
+    [world.entities.parent]
+    parent = 'efe06f2734be4925'
+
+    [world.entities.template]
+    template = 'ae30bac5063754d5'
+
+    [world.entities.transform]
+    position = [ -3.263958215713501, 0.007683753967285156, 1.1285858154296875 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = 'e6622e557b7c7ab2'
+
+    [world.entities.name]
+    name = 'npc'
+
+    [world.entities.parent]
+    parent = 'efe06f2734be4925'
+
+    [world.entities.template]
+    template = 'ae30bac5063754d5'
+
+    [world.entities.transform]
+    position = [ -0.19174790382385254, -0.004347085952758789, -1.9351139068603516 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '9223d768f8fc023c'
+
+    [world.entities.name]
+    name = 'npc'
+
+    [world.entities.parent]
+    parent = 'efe06f2734be4925'
+
+    [world.entities.template]
+    template = 'ae30bac5063754d5'
+
+    [world.entities.transform]
+    position = [ 3.525381565093994, -0.00510096549987793, -1.1114516258239746 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '19726484ae8b5cc2'
+
+    [world.entities.name]
+    name = 'npc'
+
+    [world.entities.parent]
+    parent = 'efe06f2734be4925'
+
+    [world.entities.template]
+    template = 'ae30bac5063754d5'
+
+    [world.entities.transform]
+    position = [ 2.261892318725586, -0.0043773651123046875, -1.8358955383300781 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '33d44757e84e4d00'
+
+    [world.entities.name]
+    name = 'npc'
+
+    [world.entities.parent]
+    parent = 'efe06f2734be4925'
+
+    [world.entities.template]
+    template = 'ae30bac5063754d5'
+
+    [world.entities.transform]
+    position = [ 1.2285475730895996, -0.010457277297973633, 3.8843212127685547 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = 'f2cc4317e9aa9cba'
+
+    [world.entities.name]
+    name = 'npc'
+
+    [world.entities.parent]
+    parent = 'efe06f2734be4925'
+
+    [world.entities.template]
+    template = 'ae30bac5063754d5'
+
+    [world.entities.transform]
+    position = [ 2.0263562202453613, -0.012205123901367188, -5.45168399810791 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '6f8e62b583003592'
+
+    [world.entities.name]
+    name = 'npc'
+
+    [world.entities.parent]
+    parent = 'efe06f2734be4925'
+
+    [world.entities.template]
+    template = 'ae30bac5063754d5'
+
+    [world.entities.transform]
+    position = [ 3.6579320430755615, -0.013639450073242188, -2.7612085342407227 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = 'efe06f2734be4925'
+
+    [world.entities.name]
+    name = 'Crowd'
+
+[[world.entities]]
+guid = 'd76e620fe1c2e2df'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.mesh]
+    mesh = '96b59f11b07a44b9'
+    tint = [ 1.0, 1.0, 1.0, 1.0 ]
+
+    [world.entities.name]
+    name = 'Mesh'
+
+    [world.entities.transform]
+    position = [ 158.56570434570312, 132.5809326171875, -61.81461715698242 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 2.0516467094421387, 2.0516467094421387, 2.0516467094421387 ]
+
+[[world.entities]]
+guid = '5b84f1b1c31e94fb'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.mesh]
+    mesh = 'bf80ada1391858ab'
+    tint = [ 1.0, 1.0, 1.0, 1.0 ]
+
+    [world.entities.name]
+    name = 'Mesh'
+
+    [world.entities.transform]
+    position = [ 164.39755249023438, 132.60910034179688, -62.190216064453125 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.4585009813308716, 1.4585009813308716, 1.4585009813308716 ]
+
+[[world.entities]]
+guid = '22aee8a0fce15809'
+
+    [world.entities.name]
+    name = 'npc'
+
+    [world.entities.template]
+    template = 'ae30bac5063754d5'
+
+    [world.entities.transform]
+    position = [ 168.45823669433594, 132.70846557617188, -64.78387451171875 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '979ee8de7146e501'
+
+    [world.entities.name]
+    name = 'npc'
+
+    [world.entities.template]
+    template = 'ae30bac5063754d5'
+
+    [world.entities.transform]
+    position = [ 160.65672302246094, 132.6460418701172, -64.2176284790039 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '49fef5f779c07aef'
+
+    [world.entities.name]
+    name = 'player'
+
+    [world.entities.template]
+    template = '92922d965cbdd015'
+
+    [world.entities.transform]
+    position = [ 156.6093292236328, 132.51637268066406, -58.490638732910156 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = 'b5b97bd30cf16aa0'
+tags = [ 'static', 'disabled' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.mesh]
+    mesh = '16b794b1cc125c1c'
+    tint = [ 1.0, 1.0, 1.0, 1.0 ]
+
+    [world.entities.name]
+    name = 'Mesh'
+
+    [world.entities.transform]
+    position = [ 163.22064208984375, 140.54859924316406, -61.481319427490234 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 0.8424792885780334, 0.8424792885780334, 0.8424792885780334 ]
+
+[[world.entities]]
+guid = '59cc0c402161237b'
+
+    [world.entities.attention_point]
+    enabled = true
+    head = false
+    offset = [ 0.0, 0.0, 0.0 ]
+    priority = 0.3499999940395355
+    radius = 5.0
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 2
+    restitution = 0.28999999165534973
+    shape0_half_extents = [ 0.5, 0.5, 0.5 ]
+    shape0_half_height = 0.5
+    shape0_position = [ 0.0, 0.0, 0.0 ]
+    shape0_radius = 0.5
+    shape0_rotation = [ 0.0, 0.0, 0.0 ]
+    shape0_top_radius = 0.25
+    shape0_type = 0
+    shape_count = 1
+    source = 0
+    trigger = false
+
+    [world.entities.mesh]
+    mesh = '7007a3e36318249f'
+    tint = [ 1.0, 1.0, 1.0, 1.0 ]
+
+    [world.entities.name]
+    name = 'pistol'
+
+    [world.entities.transform]
+    position = [ 3.6272106170654297, 120.33528137207031, 1.7441184520721436 ]
+    rotation = [ 0.055029477924108505, 0.15679679811000824, -0.32655346393585205, 0.9304565191268921 ]
+    scale = [ 0.9999994039535522, 0.9999998807907104, 0.9999994039535522 ]
+
+[[world.entities]]
+guid = 'abb9fc9ad662d09c'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.mesh]
+    mesh = '63132e841c222400'
+    tint = [ 1.0, 1.0, 1.0, 1.0 ]
+
+    [world.entities.name]
+    name = 'big block'
+
+    [world.entities.transform]
+    position = [ -5.898154258728027, 119.8907470703125, -6.815312385559082 ]
+    rotation = [ 0.0, 0.2837269902229309, 0.0, 0.9589051008224487 ]
+    scale = [ 2.077094316482544, 2.1846022605895996, 2.1361913681030273 ]
+
+[[world.entities]]
+guid = 'c73c289ca7f20243'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.mesh]
+    mesh = '63132e841c222400'
+    tint = [ 1.0, 1.0, 1.0, 1.0 ]
+
+    [world.entities.name]
+    name = 'small block'
+
+    [world.entities.transform]
+    position = [ -2.1995649337768555, 119.09232330322266, -8.040533065795898 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.9100404977798462, 1.5868510007858276, 2.0234832763671875 ]

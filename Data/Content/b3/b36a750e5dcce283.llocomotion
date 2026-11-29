@@ -1,0 +1,61 @@
+[asset]
+guid = 'b36a750e5dcce283'
+type = 13
+version = 1
+
+[locomotion]
+base_pose = '297924e643ca533b'
+blend_time = 0.20000000298023224
+crouch_base_pose = '46e604f459abbc5f'
+lean_acceleration = 4.0
+lean_angle = 10.0
+turn_threshold = 70.0
+
+    [locomotion.clips]
+    crouch_enter = '094b9094b3e767c3'
+    crouch_exit = '137834655744abed'
+    crouch_idle = '46e604f459abbc5f'
+    crouch_rotate_l = 'd1f9aa779076424b'
+    crouch_rotate_r = '2d8e94155d900670'
+    crouch_turn_l180 = '171bfe4deee64882'
+    crouch_turn_l90 = '93001380b7f0a9af'
+    crouch_turn_r180 = 'adaac0e5f0472fc2'
+    crouch_turn_r90 = '0513b3e92a01ec18'
+    crouch_walk_b = 'ea524f41e86705b0'
+    crouch_walk_f = 'ff9a66ca7056613c'
+    crouch_walk_l = 'd67be32cb53f6338'
+    crouch_walk_r = 'e05e6f2111c14bde'
+    fall_fast = 'bfc40527a79e7716'
+    fall_loop = '7d18d6b0a42d7a46'
+    idle = '297924e643ca533b'
+    jump_loop = '2e1bec7d629a3555'
+    jump_run_lf = 'c22ce11a95f8abbb'
+    jump_run_rf = '16b1c833068f3387'
+    jump_walk_lf = 'a9ab1222f1cc3a99'
+    jump_walk_rf = 'b8de8c8428cd0505'
+    land_heavy = '0bbd3a05968dfea5'
+    land_light = '7b06f31aaf5373b5'
+    mantle_1m_lh = '4d5320d0934777e4'
+    mantle_1m_rh = 'ac95ad2289c5d383'
+    mantle_2m = '89a2a776d5ffa590'
+    roll = '9bc654841b60bac4'
+    rotate_l = '7577f4e1a8baa19d'
+    rotate_r = '9a829f59f4a4ebaf'
+    run_b = '955144cf035d4aa7'
+    run_f = '29ed001bd9e533c2'
+    run_lb = '32cc638535e11556'
+    run_lf = 'c9dcee99379a4b39'
+    run_rb = '6dfa5af00ecc2523'
+    run_rf = '6bc3a3ce1294bc93'
+    sprint_f = '829b0b3209b3bff5'
+    sprint_impulse = '11aaf8e0202078e8'
+    turn_l180 = 'f225aaa88fdf9c83'
+    turn_l90 = '28e56aaf062c2fa1'
+    turn_r180 = '6fb91190b7fdc411'
+    turn_r90 = 'de98f6119285268e'
+    walk_b = '7ff3a3d148dc8702'
+    walk_f = '2ac9bf670f549480'
+    walk_lb = '7264417e67673ef4'
+    walk_lf = 'fef4aacbce980171'
+    walk_rb = '0802cefe7c6a8d9f'
+    walk_rf = 'b161f98a8636c554'

@@ -1,0 +1,244 @@
+[animation]
+duration = 2.0
+frames = 61
+loop = true
+skeleton = '08b828a37e6f5f1d'
+tracks = 68
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'BasePose_CLF'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'BasePose_N'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Dummy'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Enable_FootIK_L'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Enable_FootIK_R'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Enable_HandIK_L'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Enable_HandIK_R'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Enable_SpineRotation'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Enable_Transition'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Feet_Crossing'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Feet_Position'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'FootLock_L'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'FootLock_R'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'HipOrientation_Bias'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Arm_L'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Arm_L_Add'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Arm_L_LS'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Arm_R'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Arm_R_Add'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Arm_R_LS'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Hand_L'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Hand_R'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Head'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Head_Add'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Legs'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Pelvis'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Spine'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Layering_Spine_Add'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Mask_AimOffset'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Mask_FootstepSound'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Mask_LandPrediction'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Mask_Lean'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Mask_Sprint'
+
+    [[animation.source_curves]]
+    keys = [
+        [ 0.0, 0.02195405401289463 ],
+        [ 0.03333333507180214, 0.08824296295642853 ],
+        [ 0.06666667014360428, 0.18810300529003143 ],
+        [ 0.10000000149011612, 0.32153448462486267 ],
+        [ 0.13333334028720856, 0.4885368049144745 ],
+        [ 0.1666666716337204, 0.6891105771064758 ],
+        [ 0.20000000298023224, 0.923255443572998 ],
+        [ 0.23333333432674408, 1.190972089767456 ],
+        [ 0.2666666805744171, 1.4922610521316528 ],
+        [ 0.30000001192092896, 1.8271218538284302 ],
+        [ 0.3333333432674408, 2.195549488067627 ],
+        [ 0.36666667461395264, 2.5975542068481445 ],
+        [ 0.4000000059604645, 3.0331172943115234 ],
+        [ 0.4333333373069763, 3.5022497177124023 ],
+        [ 0.46666666865348816, 3.844411849975586 ],
+        [ 0.5, 4.014547348022461 ],
+        [ 0.5333333611488342, 4.150653839111328 ],
+        [ 0.5666666626930237, 4.252632141113281 ],
+        [ 0.6000000238418579, 4.320594787597656 ],
+        [ 0.6333333253860474, 4.354557037353516 ],
+        [ 0.6666666865348816, 4.354404449462891 ],
+        [ 0.699999988079071, 4.320278167724609 ],
+        [ 0.7333333492279053, 4.251991271972656 ],
+        [ 0.7666666507720947, 4.149772644042969 ],
+        [ 0.800000011920929, 4.013462066650391 ],
+        [ 0.8333333134651184, 3.8430709838867188 ],
+        [ 0.8666666746139526, 3.638641357421875 ],
+        [ 0.8999999761581421, 3.4001848697662354 ],
+        [ 0.9333333373069763, 3.1276931762695312 ],
+        [ 0.9666666388511658, 2.8211443424224854 ],
+        [ 1.0, 2.4805374145507812 ],
+        [ 1.0333333015441895, 2.105865955352783 ],
+        [ 1.0666667222976685, 1.6971733570098877 ],
+        [ 1.100000023841858, 1.254417061805725 ],
+        [ 1.1333333253860474, 0.7776261568069458 ],
+        [ 1.1666666269302368, 0.2667698860168457 ],
+        [ 1.2000000476837158, -1.9080781044067407e-07 ],
+        [ 1.2333333492279053, 0.0 ],
+        [ 1.2666666507720947, 0.0 ],
+        [ 1.2999999523162842, 0.0 ],
+        [ 1.3333333730697632, 0.0 ],
+        [ 1.3666666746139526, 0.0 ],
+        [ 1.399999976158142, 0.0 ],
+        [ 1.4333332777023315, 0.0 ],
+        [ 1.4666666984558105, 0.0 ],
+        [ 1.5, 0.0 ],
+        [ 1.5333333015441895, 0.0 ],
+        [ 1.5666667222976685, 0.0 ],
+        [ 1.600000023841858, 0.0 ],
+        [ 1.6333333253860474, 0.0 ],
+        [ 1.6666666269302368, 0.0 ],
+        [ 1.7000000476837158, 0.0 ],
+        [ 1.7333333492279053, 0.0 ],
+        [ 1.7666666507720947, 0.0 ],
+        [ 1.7999999523162842, 0.0 ],
+        [ 1.8333333730697632, 0.0 ],
+        [ 1.8666666746139526, 0.0 ],
+        [ 1.899999976158142, 0.0 ],
+        [ 1.9333332777023315, 0.0 ],
+        [ 1.9666666984558105, 0.0 ],
+        [ 2.0, 0.0 ]
+    ]
+    name = 'RotationAmount'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'VB Stop_Target'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'VB root_root'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Weight_Gait'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'Weight_InAir'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'YawOffset'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'ik_foot_root'
+
+    [[animation.source_curves]]
+    keys = [ [ 0.0, 0.0 ] ]
+    name = 'root'
+
+[asset]
+guid = '0513b3e92a01ec18'
+type = 6
+version = 1
+
+[import]
+clip = 'Unreal Take'
+rotation = [ -90.0, 0.0, 0.0 ]
+scale = 1.0
+source = 'D:/Dev/Assets/Locomotion/Animations/Base/TurnInPlace/ALS_CLF_TurnIP_R90.FBX'
+translation = [ 0.0, 0.0, 0.0 ]
