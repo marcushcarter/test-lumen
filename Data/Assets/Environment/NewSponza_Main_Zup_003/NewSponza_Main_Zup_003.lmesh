@@ -1,5 +1,5 @@
 [asset]
-guid = '16b794b1cc125c1c'
+guid = '9f96290a91b05512'
 type = 2
 version = 1
 
@@ -16,8 +16,8 @@ max_levels = 10
 max_tris = 64
 max_verts = 64
 rotation = [ 0.0, 0.0, 0.0 ]
-scale = 0.10000000149011612
-source = 'D:/Dev/Assets/Meshes/Statues/dragon_with_pearl/scene.gltf'
+scale = 1.0
+source = 'D:/Dev/Assets/Meshes/Expiremental/main_sponza/main_sponza/NewSponza_Main_Zup_003.fbx'
 translation = [ 0.0, 0.0, 0.0 ]
 
     [[import.collision_shapes]]
@@ -36,5 +36,5 @@ translation = [ 0.0, 0.0, 0.0 ]
 
 [mesh]
 collision = true
-materials = [ '' ]
+materials = [ '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '' ]
 skinned = false

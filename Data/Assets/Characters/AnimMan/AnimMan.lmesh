@@ -9,7 +9,7 @@ collision_exclude_masked = true
 collision_min_feature = 0.15000000596046448
 collision_type = 'shapes'
 dag_level = 'clustered_dag'
-generate_materials = true
+generate_materials = false
 group_size = 8
 load_skeleton = true
 max_levels = 10
@@ -21,5 +21,21 @@ source = 'D:/Dev/Assets/UE5 ALS Project/Characters/AnimMan.FBX'
 translation = [ 0.0, 0.0, 0.0 ]
 
 [mesh]
-materials = []
+materials = [
+    '3bec539f8c6d2c56',
+    '3fea2fc22699ae4f',
+    'e895334e603b9889',
+    'e5b9a06b385a4f70',
+    'd938bd3804601516',
+    'c4704b542799038b',
+    '7c87753693d300f1',
+    '5334435ab90b3046',
+    'e9c2836595124b00',
+    '44c569ea8bfc2a8d',
+    'f3201af46538794f',
+    '7ab5e6af17de11f7',
+    'd6df6f356c8c7ec2',
+    '293e4b320e823423',
+    'eff8539ea578d437'
+]
 skinned = true

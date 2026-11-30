@@ -5,7 +5,6 @@ version = 1
 
 [world.environment]
 plain_materials = false
-screen_gi = true
 
 [world.physics]
 gravity = 9.8100004196167
@@ -37,70 +36,27 @@ substeps = 2
 vorticity = 1.600000023841858
 
 [[world.entities]]
-guid = 'fa3fbd0c299ba2ca'
+guid = '067afcef4aa6f8c4'
+tags = [ 'static', 'disabled' ]
 
-    [world.entities.attention_point]
-    enabled = true
-    head = true
-    offset = [ 0.0, 0.0, 0.0 ]
-    priority = 0.5
-    radius = 12.0
-
-    [world.entities.camera]
-    actions_third_person = true
-    distance = 3.0
-    eye_offset = [ 0.0, 0.07999999821186066, 0.11999999731779099 ]
-    fp_pitch_max = 85.0
-    fp_pitch_min = -85.0
-    head_bone = ''
-    hide_head = true
-    pitch_max = 60.0
-    pitch_min = -70.0
-    pivot_height = 1.600000023841858
-    radius = 0.20000000298023224
-    shoulder = 0.3499999940395355
-    type = 0
-
-    [world.entities.character]
-    set = 'b36a750e5dcce283'
-
-    [world.entities.look_at]
-    camera_weight = 0.0
-    pitch_max = 60.0
-    speed = 5.0
-    split = [ 0.30000001192092896, 0.30000001192092896, 0.4000000059604645 ]
-    turn_speed = 180.0
-    yaw_max = 70.0
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
 
     [world.entities.mesh]
-    mesh = '08b828a37e6f5f1d'
-    tint = [ 0.5191256999969482, 0.5506585836410522, 1.0, 1.0 ]
-
-    [world.entities.movement]
-    acceleration = 12.0
-    air_control = 0.25
-    brake = 25.0
-    crouch_height = 1.2000000476837158
-    crouch_speed = 1.399999976158142
-    deceleration = 12.0
-    height = 1.7999999523162842
-    jump_height = 1.100000023841858
-    mass = 75.0
-    max_slope = 50.0
-    player = true
-    radius = 0.30000001192092896
-    redirect_rate = 540.0
-    responsiveness = 0.6499999761581421
-    run_speed = 4.199999809265137
-    sprint_speed = 6.800000190734863
-    step_up = 0.44999998807907104
-    strafe = true
-    turn_rate = 720.0
-    walk_speed = 1.75
-    wander = false
+    mesh = '9f96290a91b05512'
+    tint = [ 1.0, 1.0, 1.0, 1.0 ]
 
     [world.entities.name]
-    name = 'player'
+    name = 'Sponza'
+
+    [world.entities.parent]
+    parent = '989bcfd21f4b3623'
 
     [world.entities.transform]
     position = [ 0.0, 0.0, 0.0 ]
@@ -157,6 +113,9 @@ guid = '1954ea79ba1938aa'
 
     [world.entities.name]
     name = 'companion'
+
+    [world.entities.parent]
+    parent = 'efe06f2734be4925'
 
     [world.entities.transform]
     position = [ 0.0, 0.0, 3.4000000953674316 ]
@@ -373,6 +332,9 @@ guid = 'efe06f2734be4925'
     [world.entities.name]
     name = 'Crowd'
 
+    [world.entities.parent]
+    parent = '405123a0508a94b0'
+
 [[world.entities]]
 guid = '59cc0c402161237b'
 
@@ -438,7 +400,7 @@ tags = [ 'static' ]
     parent = '405123a0508a94b0'
 
     [world.entities.transform]
-    position = [ 3.8435192108154297, 0.9907417297363281, 0.30841684341430664 ]
+    position = [ 6.733745574951172, 0.9907417297363281, 0.30841684341430664 ]
     rotation = [ 0.0, 0.2837269902229309, 0.0, 0.9589051008224487 ]
     scale = [ 2.077094316482544, 2.1846022605895996, 2.1361913681030273 ]
 
@@ -488,7 +450,7 @@ tags = [ 'static' ]
     tint = [ 1.0, 1.0, 1.0, 1.0 ]
 
     [world.entities.name]
-    name = 'Mesh'
+    name = 'scaffolding'
 
     [world.entities.parent]
     parent = '405123a0508a94b0'
@@ -510,8 +472,11 @@ guid = '34e122f2fe7c9f77'
     [world.entities.name]
     name = 'props'
 
+    [world.entities.parent]
+    parent = '405123a0508a94b0'
+
 [[world.entities]]
-guid = '6ac0eda37d8bc182'
+guid = '4e48b2c54b3c97aa'
 tags = [ 'static' ]
 
     [world.entities.collision]
@@ -528,19 +493,16 @@ tags = [ 'static' ]
     tint = [ 1.0, 1.0, 1.0, 1.0 ]
 
     [world.entities.name]
-    name = 'statue'
-
-    [world.entities.parent]
-    parent = '405123a0508a94b0'
+    name = 'Mesh'
 
     [world.entities.transform]
-    position = [ 6.374480247497559, -0.010355472564697266, -7.714451789855957 ]
-    rotation = [ 0.0, -0.43358129262924194, 0.0, 0.9011144638061523 ]
-    scale = [ 1.0000001192092896, 1.0, 1.0000001192092896 ]
+    position = [ 4.503215789794922, 0.01836872100830078, -5.155684947967529 ]
+    rotation = [ 0.0, -0.3419879674911499, 0.0, 0.9397043585777283 ]
+    scale = [ 0.9999998807907104, 1.0, 0.9999998807907104 ]
 
 [[world.entities]]
-guid = 'd4a220450f461748'
-tags = [ 'static' ]
+guid = 'd4d503cb0e0c20ba'
+tags = [ 'static', 'disabled' ]
 
     [world.entities.collision]
     friction = 0.5
@@ -552,16 +514,89 @@ tags = [ 'static' ]
     trigger = false
 
     [world.entities.mesh]
-    mesh = '16b794b1cc125c1c'
+    mesh = '2e2ca3ba265ee2ce'
     tint = [ 1.0, 1.0, 1.0, 1.0 ]
 
     [world.entities.name]
-    name = 'Mesh'
+    name = 'Bistro'
+
+    [world.entities.parent]
+    parent = '75e013f7fb464b80'
+
+    [world.entities.transform]
+    position = [ 0.0, 0.0, 0.0 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '989bcfd21f4b3623'
+tags = [ 'disabled' ]
+
+    [world.entities.name]
+    name = 'Sponza'
+
+[[world.entities]]
+guid = '75e013f7fb464b80'
+tags = [ 'disabled' ]
+
+    [world.entities.name]
+    name = 'Bistro'
+
+[[world.entities]]
+guid = 'a686ce112a334448'
+
+    [world.entities.name]
+    name = 'player'
+
+    [world.entities.parent]
+    parent = '989bcfd21f4b3623'
+
+    [world.entities.template]
+    template = '4a441ebcbc85b1cf'
+
+    [world.entities.transform]
+    position = [ -6.303005218505859, 0.0011582374572753906, 0.024789869785308838 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+    [[world.entities.overrides]]
+    part = '70c10d02cb4f5d0c'
+    tags = [ 'disabled' ]
+
+[[world.entities]]
+guid = 'c1dcb6894778e747'
+
+    [world.entities.name]
+    name = 'player'
+
+    [world.entities.parent]
+    parent = '75e013f7fb464b80'
+
+    [world.entities.template]
+    template = '4a441ebcbc85b1cf'
+
+    [world.entities.transform]
+    position = [ -12.0889892578125, 0.31578850746154785, 2.9552133083343506 ]
+    rotation = [ 0.0, 0.7933533191680908, 0.0, 0.6087614297866821 ]
+    scale = [ 1.0000020265579224, 1.0, 1.0000020265579224 ]
+
+    [[world.entities.overrides]]
+    part = '70c10d02cb4f5d0c'
+    tags = [ 'disabled' ]
+
+[[world.entities]]
+guid = '0a1c5eaa0e134e2a'
+
+    [world.entities.name]
+    name = 'player'
 
     [world.entities.parent]
     parent = '405123a0508a94b0'
 
+    [world.entities.template]
+    template = '4a441ebcbc85b1cf'
+
     [world.entities.transform]
-    position = [ -6.422924995422363, 1.9866411685943604, -4.850589752197266 ]
+    position = [ -2.52639102935791, -0.011615753173828125, -2.815537929534912 ]
     rotation = [ 0.0, 0.0, 0.0, 1.0 ]
-    scale = [ 0.20000000298023224, 0.20000000298023224, 0.20000000298023224 ]
+    scale = [ 1.0, 1.0, 1.0 ]

@@ -36,5 +36,5 @@ translation = [ 0.0, 0.0, 0.0 ]
 
 [mesh]
 collision = true
-materials = []
+materials = [ '85e0fd8968a45ebc', 'd08b0140b046f526' ]
 skinned = false
