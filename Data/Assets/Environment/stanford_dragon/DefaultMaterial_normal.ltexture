@@ -1,0 +1,23 @@
+[asset]
+guid = '62ac70359834449b'
+type = 1
+version = 1
+
+[import]
+alpha_cutoff = 0.0
+flip_green = false
+generate_mips = true
+max_size = 1024
+quality = 'best'
+rdo_lambda = 0.0
+source = 'D:/Dev/Assets/Meshes/Expiremental/stanford_dragon_pbr/DefaultMaterial_normal.png'
+source_channel = -1
+source_height = 4096
+source_width = 4096
+
+[texture]
+channels = 2
+height = 1024
+srgb = false
+usage = 'normal'
+width = 1024

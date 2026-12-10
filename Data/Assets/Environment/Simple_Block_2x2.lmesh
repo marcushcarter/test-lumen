@@ -1,5 +1,5 @@
 [asset]
-guid = '7007a3e36318249f'
+guid = 'ffd3a185c0b7b263'
 type = 2
 version = 1
 
@@ -17,7 +17,7 @@ max_tris = 64
 max_verts = 64
 rotation = [ 0.0, 0.0, 0.0 ]
 scale = 1.0
-source = 'D:/Dev/Assets/UE5 ALS Project/Props/M9.FBX'
+source = 'D:/Dev/Assets/Locomotion/Environment/Simple_Block_2x2.FBX'
 translation = [ 0.0, 0.0, 0.0 ]
 
     [[import.collision_shapes]]
@@ -26,15 +26,15 @@ translation = [ 0.0, 0.0, 0.0 ]
     half_extents = [ 0.5, 0.5, 0.5 ]
     half_height = 0.5
     min_feature = 0.15000000596046448
-    name = 'Convex Hull'
+    name = 'Triangle Mesh'
     position = [ 0.0, 0.0, 0.0 ]
     radius = 0.5
     rotation = [ 0.0, 0.0, 0.0 ]
     slot = -1
     top_radius = 0.25
-    type = 'hull'
+    type = 'mesh'
 
 [mesh]
 collision = true
-materials = [ 'e8e5cccb9ce9b564' ]
-skinned = true
+materials = [ '86a45f3296606d36', '86a45f3296606d36' ]
+skinned = false

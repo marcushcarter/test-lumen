@@ -1,18 +1,16 @@
 [asset]
-guid = 'e8e5cccb9ce9b564'
+guid = '86a45f3296606d36'
 type = 4
 version = 1
-
-[import]
-name = 'M_Prop_M9'
-source = 'D:/Dev/Assets/UE5 ALS Project/Props/M9.FBX'
 
 [material]
 alpha_cutoff = 0.5
 alpha_mode = 'Opaque'
 base_color_texture = ''
-color = [ 0.9999999403953552, 0.845221221446991, 0.24780049920082092 ]
+color = [ 1.0, 1.0, 1.0 ]
 mask_channel = 'A'
 mask_texture = ''
+metallic = 1.0
 normal_texture = ''
+roughness = 0.0
 two_sided = false

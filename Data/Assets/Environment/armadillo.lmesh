@@ -1,5 +1,5 @@
 [asset]
-guid = '9f96290a91b05512'
+guid = '5df481c91c8d0475'
 type = 2
 version = 1
 
@@ -17,7 +17,7 @@ max_tris = 64
 max_verts = 64
 rotation = [ 0.0, 0.0, 0.0 ]
 scale = 1.0
-source = 'D:/Dev/Assets/Meshes/Expiremental/main_sponza/main_sponza/NewSponza_Main_Zup_003.fbx'
+source = 'D:/Dev/Assets/Meshes/Expiremental/armadillo.obj'
 translation = [ 0.0, 0.0, 0.0 ]
 
     [[import.collision_shapes]]
@@ -36,5 +36,5 @@ translation = [ 0.0, 0.0, 0.0 ]
 
 [mesh]
 collision = true
-materials = [ '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '' ]
+materials = [ '673903e2eda85c08' ]
 skinned = false
