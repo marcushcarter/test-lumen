@@ -10,10 +10,11 @@ plain_materials = false
 gravity = 9.8100004196167
 
 [world.shadows]
-cascade0_shadow = true
-cascade1_shadow = true
-heightfield_shadow = true
-player_shadow = true
+contact_shadows = false
+dynamic_cascades = true
+near_field = true
+static_cascades = true
+terrain_cascade = true
 
 [world.terrain]
 terrain = '1601088a9045d7dc'
@@ -37,6 +38,7 @@ vorticity = 1.600000023841858
 
 [[world.entities]]
 guid = '1954ea79ba1938aa'
+tags = [ 'disabled' ]
 
     [world.entities.attention_point]
     enabled = true
@@ -96,6 +98,7 @@ guid = '1954ea79ba1938aa'
 
 [[world.entities]]
 guid = 'e11263b872973f84'
+tags = [ 'disabled' ]
 
     [world.entities.attention_point]
     enabled = true
@@ -145,6 +148,10 @@ guid = '593612bb67380d5d'
     rotation = [ 0.0, 0.0, 0.0, 1.0 ]
     scale = [ 1.0, 1.0, 1.0 ]
 
+    [[world.entities.overrides]]
+    part = '4c103672b9abb1de'
+    tags = [ 'disabled' ]
+
 [[world.entities]]
 guid = '395de67b41369376'
 
@@ -161,6 +168,10 @@ guid = '395de67b41369376'
     position = [ 2.0412817001342773, -0.005791664123535156, -0.49956178665161133 ]
     rotation = [ 0.0, 0.0, 0.0, 1.0 ]
     scale = [ 1.0, 1.0, 1.0 ]
+
+    [[world.entities.overrides]]
+    part = '4c103672b9abb1de'
+    tags = [ 'disabled' ]
 
 [[world.entities]]
 guid = '66a7acf9d3d51813'
@@ -179,6 +190,10 @@ guid = '66a7acf9d3d51813'
     rotation = [ 0.0, 0.0, 0.0, 1.0 ]
     scale = [ 1.0, 1.0, 1.0 ]
 
+    [[world.entities.overrides]]
+    part = '4c103672b9abb1de'
+    tags = [ 'disabled' ]
+
 [[world.entities]]
 guid = '2802990a34c64ed2'
 
@@ -195,6 +210,10 @@ guid = '2802990a34c64ed2'
     position = [ -3.263958215713501, 0.007683753967285156, 1.1285858154296875 ]
     rotation = [ 0.0, 0.0, 0.0, 1.0 ]
     scale = [ 1.0, 1.0, 1.0 ]
+
+    [[world.entities.overrides]]
+    part = '4c103672b9abb1de'
+    tags = [ 'disabled' ]
 
 [[world.entities]]
 guid = 'e6622e557b7c7ab2'
@@ -213,6 +232,10 @@ guid = 'e6622e557b7c7ab2'
     rotation = [ 0.0, 0.0, 0.0, 1.0 ]
     scale = [ 1.0, 1.0, 1.0 ]
 
+    [[world.entities.overrides]]
+    part = '4c103672b9abb1de'
+    tags = [ 'disabled' ]
+
 [[world.entities]]
 guid = '9223d768f8fc023c'
 
@@ -229,6 +252,10 @@ guid = '9223d768f8fc023c'
     position = [ 3.525381565093994, -0.00510096549987793, -1.1114516258239746 ]
     rotation = [ 0.0, 0.0, 0.0, 1.0 ]
     scale = [ 1.0, 1.0, 1.0 ]
+
+    [[world.entities.overrides]]
+    part = '4c103672b9abb1de'
+    tags = [ 'disabled' ]
 
 [[world.entities]]
 guid = '19726484ae8b5cc2'
@@ -247,6 +274,10 @@ guid = '19726484ae8b5cc2'
     rotation = [ 0.0, 0.0, 0.0, 1.0 ]
     scale = [ 1.0, 1.0, 1.0 ]
 
+    [[world.entities.overrides]]
+    part = '4c103672b9abb1de'
+    tags = [ 'disabled' ]
+
 [[world.entities]]
 guid = '33d44757e84e4d00'
 
@@ -263,6 +294,10 @@ guid = '33d44757e84e4d00'
     position = [ 1.2285475730895996, -0.010457277297973633, 3.8843212127685547 ]
     rotation = [ 0.0, 0.0, 0.0, 1.0 ]
     scale = [ 1.0, 1.0, 1.0 ]
+
+    [[world.entities.overrides]]
+    part = '4c103672b9abb1de'
+    tags = [ 'disabled' ]
 
 [[world.entities]]
 guid = 'f2cc4317e9aa9cba'
@@ -281,6 +316,10 @@ guid = 'f2cc4317e9aa9cba'
     rotation = [ 0.0, 0.0, 0.0, 1.0 ]
     scale = [ 1.0, 1.0, 1.0 ]
 
+    [[world.entities.overrides]]
+    part = '4c103672b9abb1de'
+    tags = [ 'disabled' ]
+
 [[world.entities]]
 guid = '6f8e62b583003592'
 
@@ -298,14 +337,20 @@ guid = '6f8e62b583003592'
     rotation = [ 0.0, 0.0, 0.0, 1.0 ]
     scale = [ 1.0, 1.0, 1.0 ]
 
+    [[world.entities.overrides]]
+    part = '4c103672b9abb1de'
+    tags = [ 'disabled' ]
+
 [[world.entities]]
 guid = 'efe06f2734be4925'
+tags = [ 'disabled' ]
 
     [world.entities.name]
     name = 'Crowd'
 
 [[world.entities]]
 guid = '59cc0c402161237b'
+tags = [ 'disabled' ]
 
     [world.entities.attention_point]
     enabled = true
@@ -347,7 +392,7 @@ guid = '59cc0c402161237b'
 
 [[world.entities]]
 guid = 'abb9fc9ad662d09c'
-tags = [ 'static' ]
+tags = [ 'static', 'disabled' ]
 
     [world.entities.collision]
     friction = 0.5
@@ -375,7 +420,7 @@ tags = [ 'static' ]
 
 [[world.entities]]
 guid = 'c73c289ca7f20243'
-tags = [ 'static' ]
+tags = [ 'static', 'disabled' ]
 
     [world.entities.collision]
     friction = 0.5
@@ -403,7 +448,7 @@ tags = [ 'static' ]
 
 [[world.entities]]
 guid = 'c461cc1ce1725676'
-tags = [ 'static' ]
+tags = [ 'static', 'disabled' ]
 
     [world.entities.collision]
     friction = 0.5
@@ -419,7 +464,7 @@ tags = [ 'static' ]
     tint = [ 1.0, 1.0, 1.0, 1.0 ]
 
     [world.entities.name]
-    name = 'scaffolding'
+    name = 'Scaffolding'
 
     [world.entities.parent]
     parent = '80c5e53915890b11'
@@ -431,13 +476,14 @@ tags = [ 'static' ]
 
 [[world.entities]]
 guid = '34e122f2fe7c9f77'
+tags = [ 'disabled' ]
 
     [world.entities.name]
     name = 'props'
 
 [[world.entities]]
 guid = '4e48b2c54b3c97aa'
-tags = [ 'static' ]
+tags = [ 'static', 'disabled' ]
 
     [world.entities.collision]
     friction = 0.5
@@ -473,13 +519,13 @@ guid = '0a1c5eaa0e134e2a'
     template = '4a441ebcbc85b1cf'
 
     [world.entities.transform]
-    position = [ -2.52639102935791, 1.5975433588027954, -2.815537929534912 ]
+    position = [ -2.52639102935791, -0.012807965278625488, -2.815537929534912 ]
     rotation = [ 0.0, 0.0, 0.0, 1.0 ]
     scale = [ 1.0, 1.0, 1.0 ]
 
 [[world.entities]]
 guid = '5f327065441c9aec'
-tags = [ 'static' ]
+tags = [ 'static', 'disabled' ]
 
     [world.entities.collision]
     friction = 0.5
@@ -507,7 +553,7 @@ tags = [ 'static' ]
 
 [[world.entities]]
 guid = '225dc2433447e1e7'
-tags = [ 'static' ]
+tags = [ 'static', 'disabled' ]
 
     [world.entities.collision]
     friction = 0.5
@@ -535,7 +581,7 @@ tags = [ 'static' ]
 
 [[world.entities]]
 guid = '6ae7509c43a70dda'
-tags = [ 'static' ]
+tags = [ 'static', 'disabled' ]
 
     [world.entities.collision]
     friction = 0.5
@@ -557,13 +603,13 @@ tags = [ 'static' ]
     parent = '283c5c7aa69a0133'
 
     [world.entities.transform]
-    position = [ 25.556690216064453, 0.4184213876724243, -6.291614532470703 ]
+    position = [ 25.556690216064453, 0.4184213876724243, -9.303571701049805 ]
     rotation = [ 0.0, 0.0, 0.0, 1.0 ]
     scale = [ 0.7852120399475098, 6.149351596832275, 6.778034687042236 ]
 
 [[world.entities]]
 guid = '1ebab1dcd611ba1c'
-tags = [ 'static' ]
+tags = [ 'static', 'disabled' ]
 
     [world.entities.collision]
     friction = 0.5
@@ -591,7 +637,7 @@ tags = [ 'static' ]
 
 [[world.entities]]
 guid = '0d378e49151459c3'
-tags = [ 'static' ]
+tags = [ 'static', 'disabled' ]
 
     [world.entities.collision]
     friction = 0.5
@@ -619,7 +665,7 @@ tags = [ 'static' ]
 
 [[world.entities]]
 guid = '6d280e4e3a73e8ac'
-tags = [ 'static' ]
+tags = [ 'static', 'disabled' ]
 
     [world.entities.collision]
     friction = 0.5
@@ -647,7 +693,7 @@ tags = [ 'static' ]
 
 [[world.entities]]
 guid = 'f7b1032ab21d4510'
-tags = [ 'static' ]
+tags = [ 'static', 'disabled' ]
 
     [world.entities.collision]
     friction = 0.5
@@ -675,7 +721,7 @@ tags = [ 'static' ]
 
 [[world.entities]]
 guid = 'bc49b0ba1eda9149'
-tags = [ 'static' ]
+tags = [ 'static', 'disabled' ]
 
     [world.entities.collision]
     friction = 0.5
@@ -703,19 +749,21 @@ tags = [ 'static' ]
 
 [[world.entities]]
 guid = '80c5e53915890b11'
+tags = [ 'disabled' ]
 
     [world.entities.name]
     name = 'environment'
 
 [[world.entities]]
 guid = '283c5c7aa69a0133'
+tags = [ 'disabled' ]
 
     [world.entities.name]
     name = 'building'
 
 [[world.entities]]
 guid = 'cea589c5e7e6d00a'
-tags = [ 'static' ]
+tags = [ 'static', 'disabled' ]
 
     [world.entities.collision]
     friction = 0.5
@@ -737,7 +785,7 @@ tags = [ 'static' ]
     parent = '283c5c7aa69a0133'
 
     [world.entities.transform]
-    position = [ 23.709009170532227, 0.0006605386734008789, -4.134800910949707 ]
+    position = [ 23.20000648498535, 0.0006605386734008789, -3.7036399841308594 ]
     rotation = [ 0.0, 0.0, 0.0, 1.0 ]
     scale = [ 1.0, 1.0, 1.0 ]
 
@@ -762,13 +810,13 @@ tags = [ 'static', 'disabled' ]
     name = 'mirror floor'
 
     [world.entities.transform]
-    position = [ 21.724456787109375, -0.9908280372619629, -11.358014106750488 ]
+    position = [ 0.0, 0.0, 0.0 ]
     rotation = [ 0.0, 0.0, 0.0, 1.0 ]
-    scale = [ 100.0, 1.0, 100.0 ]
+    scale = [ 125.0, 0.009999999776482582, 125.0 ]
 
 [[world.entities]]
 guid = 'af36feb5c75f7260'
-tags = [ 'static' ]
+tags = [ 'static', 'disabled' ]
 
     [world.entities.collision]
     friction = 0.5
@@ -790,13 +838,13 @@ tags = [ 'static' ]
     parent = '80c5e53915890b11'
 
     [world.entities.transform]
-    position = [ 11.108001708984375, 2.3131632804870605, 15.050442695617676 ]
+    position = [ 19.12542724609375, 2.3131632804870605, 15.050442695617676 ]
     rotation = [ 0.0, 0.0, 0.0, 1.0 ]
     scale = [ 0.06008368730545044, 0.06008368730545044, 0.06008368730545044 ]
 
 [[world.entities]]
 guid = '0193e02cf38cd3ce'
-tags = [ 'static' ]
+tags = [ 'static', 'disabled' ]
 
     [world.entities.collision]
     friction = 0.5
@@ -824,6 +872,7 @@ tags = [ 'static' ]
 
 [[world.entities]]
 guid = 'd5a51a7c7aa820ce'
+tags = [ 'disabled' ]
 
     [world.entities.collision]
     friction = 0.5
@@ -848,3 +897,128 @@ guid = 'd5a51a7c7aa820ce'
     position = [ 0.5797944068908691, 0.885648250579834, 0.9771010875701904 ]
     rotation = [ 0.13454796373844147, 0.319487988948822, 0.13779187202453613, 0.9278134107589722 ]
     scale = [ 0.9999997019767761, 0.9999995827674866, 0.9999989867210388 ]
+
+[[world.entities]]
+guid = '2681a556d2d6a635'
+tags = [ 'static' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.mesh]
+    mesh = 'a31ed2d50eab75d2'
+    tint = [ 1.0, 1.0, 1.0, 1.0 ]
+
+    [world.entities.name]
+    name = 'Amsterdam_Westerkerk'
+
+    [world.entities.transform]
+    position = [ -2.3971176147460938, -1.279811143875122, 29.783950805664062 ]
+    rotation = [ 0.0, 0.7071068286895752, 0.0, -0.7071067094802856 ]
+    scale = [ 0.9999896287918091, 1.0, 0.9999896287918091 ]
+
+[[world.entities]]
+guid = '1b69172c745e945e'
+tags = [ 'static', 'disabled' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.mesh]
+    mesh = '8bbfe0408224f705'
+    tint = [ 1.0, 1.0, 1.0, 1.0 ]
+
+    [world.entities.name]
+    name = 'stanford_dragon'
+
+    [world.entities.transform]
+    position = [ -2.6497204303741455, -0.003340005874633789, 4.751944541931152 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.3678081035614014, 1.3678081035614014, 1.3678081035614014 ]
+
+[[world.entities]]
+guid = 'c987aac618870a40'
+tags = [ 'static', 'disabled' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.mesh]
+    mesh = '8bbfe0408224f705'
+    tint = [ 1.0, 1.0, 1.0, 1.0 ]
+
+    [world.entities.name]
+    name = 'stanford_dragon'
+
+    [world.entities.transform]
+    position = [ -11.792340278625488, -0.014235138893127441, 7.440313816070557 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.0, 1.0, 1.0 ]
+
+[[world.entities]]
+guid = '281473dcbd11e39b'
+tags = [ 'static', 'disabled' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.mesh]
+    mesh = '5f24584d73a274d8'
+    tint = [ 1.0, 1.0, 1.0, 1.0 ]
+
+    [world.entities.name]
+    name = 'Muchalls'
+
+    [world.entities.transform]
+    position = [ 58.765846252441406, 5.146154403686523, 1.8990745544433594 ]
+    rotation = [ -0.13051609694957733, -0.0016241002595052123, 0.012336265295743942, 0.9913681149482727 ]
+    scale = [ 0.9999991655349731, 0.9999989867210388, 0.9999990463256836 ]
+
+[[world.entities]]
+guid = '29f48d05510e3066'
+tags = [ 'static', 'disabled' ]
+
+    [world.entities.collision]
+    friction = 0.5
+    mass = 10.0
+    motion = 0
+    restitution = 0.0
+    shape_count = 0
+    source = 0
+    trigger = false
+
+    [world.entities.mesh]
+    mesh = '6da3eb8220c1a317'
+    tint = [ 1.0, 1.0, 1.0, 1.0 ]
+
+    [world.entities.name]
+    name = 'AI'
+
+    [world.entities.transform]
+    position = [ -57.858524322509766, 24.8375186920166, -35.937347412109375 ]
+    rotation = [ 0.0, 0.0, 0.0, 1.0 ]
+    scale = [ 1.8000000715255737, 1.8000000715255737, 1.8000000715255737 ]

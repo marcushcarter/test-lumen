@@ -1,0 +1,23 @@
+[asset]
+guid = '557c2ec2d633dd95'
+type = 1
+version = 1
+
+[import]
+alpha_cutoff = 0.0
+flip_green = false
+generate_mips = true
+max_size = 0
+quality = 'best'
+rdo_lambda = 0.0
+source = 'D:/Dev/Assets/butron_castle/textures/Material_u1_v1_baseColor.jpeg'
+source_channel = -1
+source_height = 8192
+source_width = 8192
+
+[texture]
+channels = 3
+height = 8192
+srgb = true
+usage = 'color'
+width = 8192

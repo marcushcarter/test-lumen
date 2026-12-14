@@ -1,0 +1,32 @@
+[asset]
+guid = '3bcf0929e65d6e27'
+type = 4
+version = 1
+
+[import]
+name = 'tripo_material_aefcf7f4-01e2-4cad-b6b6-85fab8c624ce'
+source = 'D:/Dev/Assets/castle-ai/source/model_obj (2)/model.obj'
+
+[material]
+alpha_cutoff = 0.5
+alpha_mode = 'Opaque'
+ao_channel = 'R'
+ao_strength = 1.0
+ao_texture = ''
+base_color_texture = '2205d2375d39fb02'
+color = [ 0.9999999403953552, 0.9999999403953552, 0.9999999403953552 ]
+emissive_color = [ 1.0, 1.0, 1.0 ]
+emissive_intensity = 0.0
+emissive_texture = ''
+mask_channel = 'A'
+mask_texture = ''
+metallic = 0.0
+metallic_channel = 'B'
+metallic_texture = ''
+normal_scale = 1.0
+normal_texture = ''
+roughness = 0.5
+roughness_channel = 'G'
+roughness_texture = ''
+shading_model = 'Default Lit'
+two_sided = false

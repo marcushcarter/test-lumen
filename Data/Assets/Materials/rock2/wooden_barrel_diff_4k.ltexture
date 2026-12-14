@@ -1,0 +1,23 @@
+[asset]
+guid = 'b10eb98d0d62ae00'
+type = 1
+version = 1
+
+[import]
+alpha_cutoff = 0.0
+flip_green = false
+generate_mips = true
+max_size = 1024
+quality = 'best'
+rdo_lambda = 0.0
+source = 'D:/Dev/Assets/Textures/PBR/wooden_barrel_4k.blend/textures/wooden_barrel_diff_4k.jpg'
+source_channel = -1
+source_height = 4096
+source_width = 4096
+
+[texture]
+channels = 3
+height = 1024
+srgb = true
+usage = 'color'
+width = 1024

@@ -1,0 +1,28 @@
+[asset]
+guid = 'db2ddd3256754bb3'
+type = 4
+version = 1
+
+[material]
+alpha_cutoff = 0.5
+alpha_mode = 'Opaque'
+ao_channel = 'R'
+ao_strength = 1.0
+ao_texture = ''
+base_color_texture = ''
+color = [ 0.2682926654815674, 0.10537630319595337, 0.04711481183767319 ]
+emissive_color = [ 1.0, 1.0, 1.0 ]
+emissive_intensity = 0.0
+emissive_texture = ''
+mask_channel = 'A'
+mask_texture = ''
+metallic = 0.0
+metallic_channel = 'B'
+metallic_texture = ''
+normal_scale = 1.0
+normal_texture = ''
+roughness = 0.5
+roughness_channel = 'G'
+roughness_texture = ''
+shading_model = 'Default Lit'
+two_sided = false

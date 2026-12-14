@@ -1,0 +1,28 @@
+[asset]
+guid = '78d5c957c4093a02'
+type = 4
+version = 1
+
+[material]
+alpha_cutoff = 0.5
+alpha_mode = 'Opaque'
+ao_channel = 'R'
+ao_strength = 1.0
+ao_texture = 'ec598d5021529d7d'
+base_color_texture = ''
+color = [ 0.585365891456604, 0.5710886716842651, 0.5710886716842651 ]
+emissive_color = [ 1.0, 1.0, 1.0 ]
+emissive_intensity = 0.0
+emissive_texture = ''
+mask_channel = 'A'
+mask_texture = ''
+metallic = 0.0
+metallic_channel = 'B'
+metallic_texture = ''
+normal_scale = 1.0
+normal_texture = '8711a27b011fa421'
+roughness = 1.0
+roughness_channel = 'R'
+roughness_texture = '29e09130a7718597'
+shading_model = 'Default Lit'
+two_sided = true
